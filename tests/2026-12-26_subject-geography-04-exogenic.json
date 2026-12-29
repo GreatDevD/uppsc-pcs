@@ -947,6 +947,12 @@
     "Mississippi",
     "Niger"
    ],
+   "options_hi": [
+    "नील",
+    "गंगा",
+    "मिसिसिपी",
+    "नाइजर"
+   ],
    "answer": "C",
    "explanation": "The Mississippi has long distributaries with levees like a bird's foot.",
    "explanation_hi": "मिसिसिपी की तटबंधों वाली लंबी वितरिकाएँ पक्षी के पंजे जैसी हैं।"
@@ -962,6 +968,12 @@
     "Glacial outwash",
     "Volcanic ash",
     "Loess plains"
+   ],
+   "options_hi": [
+    "चूना पत्थर (कार्स्ट) क्षेत्र",
+    "हिमनद अपक्षेप (आउटवॉश)",
+    "ज्वालामुखी राख",
+    "लोएस मैदान"
    ],
    "answer": "A",
    "explanation": "Red soil left after limestone dissolves; coloured by iron oxide.",
@@ -979,6 +991,12 @@
     "Gobi",
     "Rub al-Khali"
    ],
+   "options_hi": [
+    "थार",
+    "कालाहारी",
+    "गोबी",
+    "रब-अल-खाली"
+   ],
    "answer": "D",
    "explanation": "Rub al-Khali, Arabian Peninsula (mostly Saudi Arabia).",
    "explanation_hi": "रुब-अल-ख़ाली, अरब प्रायद्वीप (अधिकतर सऊदी अरब)।"
@@ -994,6 +1012,12 @@
     "Gangotri",
     "Pindari",
     "Milam"
+   ],
+   "options_hi": [
+    "सियाचिन",
+    "गंगोत्री",
+    "पिंडारी",
+    "मिलम"
    ],
    "answer": "B",
    "explanation": "Gaumukh (Gangotri) is the source of the Bhagirathi.",
@@ -1011,6 +1035,12 @@
     "Chilika",
     "Ashtamudi"
    ],
+   "options_hi": [
+    "पुलिकट",
+    "वेम्बनाड",
+    "चिल्का",
+    "अष्टमुडी"
+   ],
    "answer": "C",
    "explanation": "Chilika, Odisha – also India's first Ramsar site (1981).",
    "explanation_hi": "चिल्का, ओडिशा – भारत का पहला रामसर स्थल भी (1981)।"
@@ -1026,6 +1056,12 @@
     "Oxbow lake",
     "Delta",
     "Levee"
+   ],
+   "options_hi": [
+    "जलोढ़ पंख",
+    "गोखुर झील",
+    "डेल्टा",
+    "प्राकृतिक तटबंध (लेवी)"
    ],
    "answer": "A",
    "explanation": "Sudden drop in slope and speed → coarse load spread in a fan (Bhabar belt in India).",

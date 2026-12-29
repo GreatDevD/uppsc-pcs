@@ -951,6 +951,12 @@
     "Pacific",
     "African"
    ],
+   "options_hi": [
+    "यूरेशियाई",
+    "उत्तर अमेरिकी",
+    "प्रशांत",
+    "अफ्रीकी"
+   ],
    "answer": "C",
    "explanation": "Pacific – about 103.3 million sq km (Table 2.4).",
    "explanation_hi": "प्रशांत – लगभग 103.3 मिलियन वर्ग km (तालिका 2.4)।"
@@ -966,6 +972,12 @@
     "Convergent",
     "Divergent",
     "Hot spot"
+   ],
+   "options_hi": [
+    "रूपांतर (ट्रांसफ़ॉर्म)",
+    "अभिसारी",
+    "अपसारी",
+    "तप्त स्थल (हॉट स्पॉट)"
    ],
    "answer": "A",
    "explanation": "Plates slide past each other along it.",
@@ -983,6 +995,12 @@
     "Dhinodhar",
     "Baratang"
    ],
+   "options_hi": [
+    "नारकोंडम",
+    "बैरन द्वीप",
+    "धिनोधर",
+    "बाराटांग"
+   ],
    "answer": "B",
    "explanation": "Barren Island (Andaman Sea); Narcondam is dormant; Baratang has mud volcanoes.",
    "explanation_hi": "बैरन द्वीप (अंडमान सागर); नारकोंडम प्रसुप्त है; बाराटांग में पंक ज्वालामुखी हैं।"
@@ -999,6 +1017,12 @@
     "Krakatoa",
     "Mont Pelée"
    ],
+   "options_hi": [
+    "स्ट्रॉम्बोली",
+    "विसुवियस",
+    "क्राकाटोआ",
+    "माउंट पेली"
+   ],
    "answer": "D",
    "explanation": "Mont Pelée, Martinique – Pelean type, nuée ardente.",
    "explanation_hi": "माउंट पेली, मार्टीनिक – पीलियन प्रकार, न्यूए आर्डेंट।"
@@ -1014,6 +1038,12 @@
     "Shaanxi, China",
     "Tangshan, China",
     "Lisbon, Portugal"
+   ],
+   "options_hi": [
+    "कांटो, जापान",
+    "शांशी (Shaanxi), चीन",
+    "तांगशान, चीन",
+    "लिस्बन, पुर्तगाल"
    ],
    "answer": "B",
    "explanation": "Shaanxi, 1556 – about 8.3 lakh deaths.",

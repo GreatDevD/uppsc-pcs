@@ -104,8 +104,8 @@ STEP 5 – PRELIMS SPECIAL (at least 35 questions)
 - At least 35 questions, all from this chapter. Mix: statements code 9, "how many
   are correct" 6, assertion–reason 7, match the following 6, order / chronology 4,
   single fact 3. Answers spread evenly over A–D.
-- Every text field has its Hindi twin (_hi); options in English; explanation for
-  each question. Match headings are plain words ("River", not "List-I (River)").
+- Every text field has its Hindi twin (_hi), including options_hi for word options
+  (not for numbers, codes or "1 and 2 only" types); explanation for each question. Match headings are plain words ("River", not "List-I (River)").
 - Validate (JSON parses, unique no, 4 options, answer A–D, all _hi fields present)
   before pushing. Put this file name in the test: line of every page of the topic.
 

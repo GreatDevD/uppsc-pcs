@@ -991,6 +991,12 @@
     "Russia",
     "South Africa"
    ],
+   "options_hi": [
+    "संयुक्त राज्य अमेरिका",
+    "जर्मनी",
+    "रूस",
+    "दक्षिण अफ्रीका"
+   ],
    "answer": "C",
    "explanation": "The Kola Superdeep Borehole is in north-west Russia.",
    "explanation_hi": "कोला सुपरडीप बोरहोल उत्तर-पश्चिमी रूस में है।"
@@ -1006,6 +1012,12 @@
     "Oxygen",
     "Iron",
     "Aluminium"
+   ],
+   "options_hi": [
+    "सिलिकॉन",
+    "ऑक्सीजन",
+    "लोहा (आयरन)",
+    "एल्युमिनियम"
    ],
    "answer": "B",
    "explanation": "Oxygen 46.6% > silicon 27.7% > aluminium 8.1% > iron 5%.",
@@ -1023,6 +1035,12 @@
     "Granite",
     "Marble"
    ],
+   "options_hi": [
+    "स्लेट",
+    "क्वार्टज़ाइट",
+    "ग्रेनाइट",
+    "संगमरमर"
+   ],
    "answer": "D",
    "explanation": "Makrana marble (metamorphosed limestone) was used in the Taj Mahal.",
    "explanation_hi": "मकराना संगमरमर (कायांतरित चूना पत्थर) ताजमहल में लगा।"
@@ -1038,6 +1056,12 @@
     "Moho",
     "Base of the asthenosphere",
     "Outer core–inner core boundary"
+   ],
+   "options_hi": [
+    "मेंटल–क्रोड सीमा",
+    "मोहो असंबद्धता",
+    "दुर्बलतामंडल का आधार",
+    "बाह्य क्रोड–आंतरिक क्रोड सीमा"
    ],
    "answer": "A",
    "explanation": "Density jumps from about 5.5 to 10.0 at about 2,900 km (Fig 2.4).",

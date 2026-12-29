@@ -912,6 +912,12 @@
     "Bhutan",
     "Sweden"
    ],
+   "options_hi": [
+    "बांग्लादेश",
+    "नॉर्वे",
+    "भूटान",
+    "स्वीडन"
+   ],
    "answer": "A",
    "explanation": "It was meant to show that the result of an index depends on the factors chosen. The USA, Norway and Sweden came near the bottom.",
    "explanation_hi": "इसका उद्देश्य दिखाना था कि सूचकांक का परिणाम चुने गए कारकों पर निर्भर है। अमेरिका, नॉर्वे और स्वीडन सबसे नीचे के स्थानों में रहे।"
@@ -927,6 +933,12 @@
     "Bhutan",
     "Denmark",
     "India"
+   ],
+   "options_hi": [
+    "फ़िनलैंड",
+    "भूटान",
+    "डेनमार्क",
+    "भारत"
    ],
    "answer": "B",
    "explanation": "Bhutan had followed Gross National Happiness since 1972. The first World Happiness Report came out at the same time.",

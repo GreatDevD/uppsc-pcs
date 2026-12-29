@@ -159,6 +159,12 @@
     "Adamgarh",
     "Ezhuthu Guha"
    ],
+   "options_hi": [
+    "भीमबेटका",
+    "सोहागीघाट",
+    "आदमगढ़",
+    "एझुथु गुहा"
+   ],
    "explanation": "Sohagighat is in the Kaimur Hills of Uttar Pradesh. Bhimbetka (MP) was found much later, in the 1950s.",
    "explanation_hi": "सोहागीघाट उत्तर प्रदेश की कैमूर पहाड़ियों में है। भीमबेटका (म.प्र.) बहुत बाद में, 1950 के दशक में, खोजा गया।"
   },
@@ -467,6 +473,12 @@
     "Neolithic, Chalcolithic, Iron Age",
     "Chalcolithic, Harappan, Iron Age"
    ],
+   "options_hi": [
+    "पुरापाषाण, मध्यपाषाण, नवपाषाण",
+    "मध्यपाषाण, नवपाषाण, ताम्रपाषाण",
+    "नवपाषाण, ताम्रपाषाण, लौह युग",
+    "ताम्रपाषाण, हड़प्पा, लौह युग"
+   ],
    "explanation": "Koldihwa (Belan valley, UP) shows Neolithic, Chalcolithic and Iron Age layers.",
    "explanation_hi": "कोल्डिहवा (बेलन घाटी, उ.प्र.) में नवपाषाण, ताम्रपाषाण और लौह युग के स्तर हैं।"
   },
@@ -764,6 +776,12 @@
     "Copper",
     "Bronze",
     "Gold"
+   ],
+   "options_hi": [
+    "लोहा (आयरन)",
+    "ताँबा",
+    "काँसा",
+    "सोना"
    ],
    "explanation": "Copper was used along with stone in the Chalcolithic (copper–stone) Age; bronze only occasionally.",
    "explanation_hi": "ताम्रपाषाण युग में पत्थर के साथ ताँबे का उपयोग हुआ; काँसे का केवल कभी-कभी।"

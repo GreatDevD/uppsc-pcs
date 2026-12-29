@@ -912,6 +912,12 @@
     "India",
     "Poland"
    ],
+   "options_hi": [
+    "यूनाइटेड किंगडम",
+    "फ्रांस",
+    "भारत",
+    "पोलैंड"
+   ],
    "answer": "B",
    "explanation": "France announced it in 1944-45.",
    "explanation_hi": "फ्रांस ने 1944-45 में इसकी घोषणा की।"
@@ -928,6 +934,12 @@
     "440 crore",
     "540 crore"
    ],
+   "options_hi": [
+    "460 करोड़",
+    "450 करोड़",
+    "440 करोड़",
+    "540 करोड़"
+   ],
    "answer": "C",
    "explanation": "GNP = 500 – 10 = 490; NNP = 490 – 50 = 440 crore.",
    "explanation_hi": "GNP = 500 – 10 = 490; NNP = 490 – 50 = 440 करोड़।"
@@ -943,6 +955,12 @@
     "John Maynard Keynes",
     "Paul Samuelson",
     "W.W. Rostow"
+   ],
+   "options_hi": [
+    "साइमन कुज़नेट्स",
+    "जॉन मेनार्ड कीन्स",
+    "पॉल सैमुएलसन",
+    "डब्ल्यू.डब्ल्यू. रोस्टोव"
    ],
    "answer": "A",
    "explanation": "Kuznets of the NBER presented it in the report National Income 1929-32. He won the Nobel Prize in Economics in 1971.",

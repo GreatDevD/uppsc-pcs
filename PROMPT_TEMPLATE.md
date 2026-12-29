@@ -44,14 +44,16 @@ EVERY QUESTION HAS
 - "answer": "A", "B", "C" or "D"
 - "explanation": 1–3 sentences on why the answer is right
 
-HINDI (REQUIRED): the question part must be in English AND Hindi; the options stay
-English only. For every English text field below, add a Hindi twin with "_hi" at the
+HINDI (REQUIRED): the question part and the options must be in English AND Hindi. For every English text field below, add a Hindi twin with "_hi" at the
 end of its name, with the same number of items in the same order:
 question_hi, statements_hi, prompt_hi, assertion_hi, reason_hi, listIHeading_hi,
-listIIHeading_hi, listI_hi, listII_hi, items_hi, explanation_hi.
+listIIHeading_hi, listI_hi, listII_hi, items_hi, options_hi, explanation_hi.
 Use the standard Hindi of UPPCS papers (e.g. "निम्नलिखित कथनों पर विचार कीजिए:",
 "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?", "अभिकथन (A)", "कारण (R)", "सूची-I", "सूची-II").
-Leave out listII_hi when List-II is only numbers or years. Never translate "options".
+Leave out listII_hi when List-II is only numbers or years. Keep "options" in English and put
+the Hindi in "options_hi" (same order). Leave out options_hi when the options are only
+numbers, years, codes or shortcuts, or standard ones like "1 and 2 only", "Both 1 and 2",
+"Only two" and assertion_reason; the site translates those itself.
 
 TYPE-SPECIFIC FIELDS (do not number items yourself; the site numbers them)
 1. statements:  "question" (intro line), "statements": [ ... ],
@@ -71,9 +73,9 @@ RULES
 - If my question has no answer or explanation, work it out, and start that
   explanation with "[Check] ".
 - Do not drop any question. If one cannot fit the format, still include it as "mcq".
-- If my questions are only in English, translate the question part into Hindi yourself.
+- If my questions are only in English, translate the question part and options into Hindi yourself.
   If they are only in Hindi, translate the question part and options into English
-  (options in English only).
+  (English in "options", Hindi in "options_hi").
 - Output must be valid JSON: double quotes, no comments, no trailing commas.
 
 EXAMPLE OF ONE QUESTION OF EACH TYPE (Hindi shown on the first two; add it to every question)
@@ -108,6 +110,7 @@ EXAMPLE OF ONE QUESTION OF EACH TYPE (Hindi shown on the first two; add it to ev
  {"no":5,"type":"mcq","subject":"up_special",
   "question":"Dudhwa National Park is located in which district of Uttar Pradesh?",
   "options":["Bahraich","Lakhimpur Kheri","Pilibhit","Shravasti"],
+  "options_hi":["बहराइच","लखीमपुर खीरी","पीलीभीत","श्रावस्ती"],
   "answer":"B","explanation":"Dudhwa is in Lakhimpur Kheri."}
 ]
 

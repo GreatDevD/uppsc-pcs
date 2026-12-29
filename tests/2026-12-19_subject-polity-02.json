@@ -626,6 +626,12 @@
         "25 March 1971",
         "31 December 2014"
       ],
+      "options_hi": [
+        "1 जनवरी 1966",
+        "15 अगस्त 1947",
+        "25 मार्च 1971",
+        "31 दिसंबर 2014"
+      ],
       "answer": "C",
       "explanation": "Entrants before 1 January 1966 were deemed citizens; those entering between 1 January 1966 and 25 March 1971 could register and get full rights after 10 years. Entry on or after 25 March 1971 is illegal under this section.",
       "explanation_hi": "1 जनवरी 1966 से पहले आए लोग नागरिक माने गए; 1 जनवरी 1966 से 25 मार्च 1971 के बीच आए लोग पंजीकरण कर 10 वर्ष बाद पूर्ण अधिकार पा सकते थे। 25 मार्च 1971 को या उसके बाद का प्रवेश इस धारा के तहत अवैध है।"
@@ -642,6 +648,12 @@
         "12 January",
         "24 April"
       ],
+      "options_hi": [
+        "9 जनवरी",
+        "26 नवंबर",
+        "12 जनवरी",
+        "24 अप्रैल"
+      ],
       "answer": "A",
       "explanation": "It marks Mahatma Gandhi's return from South Africa on 9 January 1915. 26 November is Constitution Day, 12 January National Youth Day and 24 April National Panchayati Raj Day.",
       "explanation_hi": "यह 9 जनवरी 1915 को महात्मा गांधी की दक्षिण अफ्रीका से वापसी की याद में मनाया जाता है। 26 नवंबर संविधान दिवस, 12 जनवरी राष्ट्रीय युवा दिवस और 24 अप्रैल राष्ट्रीय पंचायती राज दिवस है।"
@@ -657,6 +669,12 @@
         "Article 10",
         "Article 11",
         "Article 12"
+      ],
+      "options_hi": [
+        "अनुच्छेद 9",
+        "अनुच्छेद 10",
+        "अनुच्छेद 11",
+        "अनुच्छेद 12"
       ],
       "answer": "C",
       "explanation": "Article 11 gives Parliament this power, used to enact the Citizenship Act, 1955. Article 9 bars those who voluntarily acquired foreign citizenship, Article 10 continues citizenship, and Article 12 defines 'State'.",

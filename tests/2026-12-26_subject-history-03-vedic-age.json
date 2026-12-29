@@ -159,6 +159,12 @@
     "Ochre Coloured Pottery",
     "Cord-marked pottery"
    ],
+   "options_hi": [
+    "उत्तरी काले चमकीले मृद्भांड",
+    "चित्रित धूसर मृद्भांड",
+    "गेरूवर्णी मृद्भांड",
+    "रस्सी-छाप मृद्भांड"
+   ],
    "explanation": "It is called the PGW–Iron Phase culture. NBPW belongs to the following Mahajanapada age.",
    "explanation_hi": "इसे PGW–लौह चरण संस्कृति कहते हैं। NBPW अगले महाजनपद काल का है।"
   },
@@ -469,6 +475,12 @@
     "Atranjikhera",
     "Sarai Nahar Rai"
    ],
+   "options_hi": [
+    "आलमगीरपुर",
+    "कोल्डिहवा",
+    "अतरंजीखेड़ा",
+    "सराय नाहर राय"
+   ],
    "explanation": "Atranjikhera (Etah) and Ahichchhatra (Bareilly) are both in western Uttar Pradesh.",
    "explanation_hi": "अतरंजीखेड़ा (एटा) और अहिच्छत्र (बरेली) दोनों पश्चिमी उत्तर प्रदेश में हैं।"
   },
@@ -764,6 +776,12 @@
     "Saraswati",
     "Vitasta",
     "Sadanira"
+   ],
+   "options_hi": [
+    "परुष्णी",
+    "सरस्वती",
+    "वितस्ता",
+    "सदानीरा"
    ],
    "explanation": "Sudas, the Bharata chief, won it on the Parushni (Ravi).",
    "explanation_hi": "भरत प्रमुख सुदास ने इसे परुष्णी (रावी) पर जीता।"

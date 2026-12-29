@@ -306,6 +306,7 @@ function normTest(raw,file){
   let a=q.answer;if(typeof a==='string'){a=a.trim().toUpperCase().replace(/[()]/g,'');a=/^[1-5]$/.test(a)?+a-1:LET.indexOf(a)}else if(typeof a==='number')a=a-1;
   const nq={...q,no:n,type,subject:(q.subject||t.subject||'general').toLowerCase(),options:opts,ans:a};
   if(opts.length!==4&&opts.length!==5)problems.push(`Q${n}: needs 4 or 5 options`);
+  if(q.options_hi&&(!Array.isArray(q.options_hi)||q.options_hi.length!==opts.length))problems.push(`Q${n}: options_hi must have as many items as options`);
   if(!(a>=0&&a<opts.length))problems.push(`Q${n}: answer must be the letter of one of the options`);
   if(type==='match'&&(!Array.isArray(q.listI)||!Array.isArray(q.listII)))problems.push(`Q${n}: match needs listI and listII`);
   if(type==='assertion_reason'&&(!q.assertion||!q.reason))problems.push(`Q${n}: needs assertion and reason`);
@@ -315,7 +316,7 @@ function normTest(raw,file){
  return t;
 }
 const P=s=>String(s??'').split('\n').filter(l=>l.trim()).map(l=>`<p>${esc(l)}</p>`).join('');
-// Optional Hindi: any question field may have a twin ending in _hi. Options are always shown in English.
+// Optional Hindi: any question field may have a twin ending in _hi. Options may have options_hi; common ones ("1 and 2 only", assertion–reason) get their Hindi automatically.
 const HI={st_q:'निम्नलिखित कथनों पर विचार कीजिए:',st_p:'उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?',ar_q:'नीचे दो कथन दिए गए हैं:',ar_a:'अभिकथन (A):',ar_r:'कारण (R):',code:'नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:',mt_q:'सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:',l1:'सूची-I',l2:'सूची-II',ch_q:'निम्नलिखित को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:'};
 const LANGS={both:'EN + हिं',en:'EN',hi:'हिंदी'};
 let LANG=LS.get('uppcs_lang','both');if(!LANGS[LANG])LANG='both';
@@ -340,12 +341,24 @@ function qBlock(q,L){
  if(Array.isArray(tb)&&tb.length)h+=`<div class="scroll"><table class="mt">${tb.map((r,i)=>`<tr>${r.map(c=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>`;
  return h;
 }
-// Both: the whole question in English, then the whole question in Hindi, then the options (English).
+// Both: the whole question in English, then the whole question in Hindi, then the options as "English / Hindi".
 function qHtml(q){
  if(!hasHi(q)||LANG==='en')return qBlock(q,'en');
  const hb=`<div class="hi">${qBlock(q,'hi')}</div>`;
  return LANG==='hi'?hb:qBlock(q,'en')+'<hr class="lsep">'+hb;
 }
+const AROPT_HI=['A और R दोनों सही हैं तथा R, A की सही व्याख्या है','A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है','A सही है, परंतु R गलत है','A गलत है, परंतु R सही है'];
+const OPT_HI={'only one':'केवल एक','only two':'केवल दो','only three':'केवल तीन','all three':'सभी तीन','all four':'सभी चार','none':'कोई नहीं','none of the above':'उपर्युक्त में से कोई नहीं','all of the above':'उपर्युक्त सभी'};
+function autoOptHi(o){const s=o.trim();let m;const ar=AROPT.indexOf(s);if(ar>=0)return AROPT_HI[ar];
+ if(OPT_HI[s.toLowerCase()])return OPT_HI[s.toLowerCase()];
+ if(m=s.match(/^both (\d) and (\d)$/i))return `${m[1]} और ${m[2]} दोनों`;
+ if(m=s.match(/^neither (\d) nor (\d)$/i))return `न तो ${m[1]} और न ही ${m[2]}`;
+ if((m=s.match(/^(\d(?:, \d)*(?: and \d)?)( only)?$/i))&&/[a-z]/i.test(s))return (m[2]?'केवल ':'')+m[1].replace(' and ',' और ');
+ return ''}
+// One option in the chosen language; numbers, codes and shortcuts have no Hindi and are shown once.
+function optHtml(q,k){const e=q.options[k],h=hasHi(q)?((Array.isArray(q.options_hi)&&q.options_hi[k])||autoOptHi(e)):'';
+ if(!h||h===e||LANG==='en')return esc(e);
+ return LANG==='hi'?`<span class="hi">${esc(h)}</span>`:`${esc(e)} / <span class="hi">${esc(h)}</span>`}
 function expHtml(q){const e=q.explanation,h=q.explanation_hi;if(!e&&!h)return '';
  const showH=h&&LANG!=='en',showE=e&&(LANG!=='hi'||!h);
  return `<div class="exp">${showE?`<b>Explanation:</b> ${esc(e)}`:''}${showE&&showH?'<br><br>':''}${showH?`<span class="hi"><b>व्याख्या:</b> ${esc(h)}</span>`:''}</div>`}
@@ -660,7 +673,7 @@ async function vStart(file){nav('');
  $('app').innerHTML=`<section class="hero ${t.kind==='pyq'?'pyq':'mock'}"><div class="wrap"><p class="kick">${kindLabel(t.kind)}</p><h1>${esc(t.title)}</h1><div class="pills"><span>${ic('file-text')}${t.qs.length} questions</span><span>${ic('clock')}${t.dur} minutes</span>${t.date?`<span>${nice(t.date)}</span>`:''}</div></div></section>
  <div class="wrap lift"><div class="card" style="margin-top:0">
  <p style="margin-top:0">Correct: <b>+${t.marks.toFixed(2)}</b> · Wrong: <b>−${(t.marks*t.neg).toFixed(2)}</b> · Unanswered: <b>0</b></p>
- ${t.instructions?P(t.instructions):''}${testHasHi(t)?'<p class="small mut">Questions are shown in English and Hindi; options are in English. The language button at the top of the test switches between both, English only and Hindi only.</p>':''}
+ ${t.instructions?P(t.instructions):''}${testHasHi(t)?'<p class="small mut">Questions and options are shown in English and Hindi. The language button at the top of the test switches between both, English only and Hindi only.</p>':''}
  <p class="mut small">The timer keeps running if you close the page; open the test again to resume. The test is submitted automatically when time runs out.</p>
  ${t.problems.length?`<div class="notice bad">${t.problems.length} problem(s) in this file. Questions with errors are left out.<br>${t.problems.slice(0,6).map(esc).join('<br>')}</div>`:''}
  ${A.length?`<p class="small">You have attempted this test ${A.length} time${A.length>1?'s':''}. Best score: <b class="num">${A.reduce((m,a)=>Math.max(m,a.score),-Infinity).toFixed(1)}</b></p>`:''}
@@ -679,7 +692,7 @@ function drawQ(keep){stop();bare();
  $('app').innerHTML=`<div class="tbar"><div class="wrap"><button class="btn s" data-act="pal">Q <span class="num">${i+1}/${qs.length}</span> ▾</button><span id="tm" class="tm"></span>${langBtn(cur.t)}<button class="btn s a" data-act="askSub">Submit</button></div></div>
  <div class="wrap"><article class="card"><div class="row" style="gap:6px;margin-bottom:10px">${chips(q)}${live.flag[i]?'<span class="chip" style="color:var(--warn)">Marked for review</span>':''}</div>
  <div class="qtext"><p><b>Q${i+1}.</b></p>${qHtml(q)}</div>
- ${q.options.map((o,k)=>`<button class="opt${sel===k?' on':''}" data-act="opt" data-k="${k}"><span class="o">${LET[k]}</span><span>${esc(o)}</span></button>`).join('')}
+ ${q.options.map((o,k)=>`<button class="opt${sel===k?' on':''}" data-act="opt" data-k="${k}"><span class="o">${LET[k]}</span><span>${optHtml(q,k)}</span></button>`).join('')}
  <div class="row" style="margin-top:10px"><button class="btn s" data-act="clr"${sel==null?' disabled':''}>Clear response</button><button class="btn s" data-act="flg">${live.flag[i]?'Unmark':'Mark for review'}</button></div></article>
  <div class="row" style="justify-content:space-between;margin-bottom:30px"><button class="btn" data-act="prv"${i?'':' disabled'}>← Previous</button><button class="btn p" data-act="nxt">${i<qs.length-1?'Save &amp; next →':'Finish'}</button></div></div>`;
  const up=()=>{const s=left(),el=$('tm');if(!el)return;el.textContent=hms(s);el.classList.toggle('low',s<300);if(s<=0){stop();submit(true)}};up();tick=setInterval(up,1000);
@@ -731,7 +744,7 @@ function drawReview(){const {a,t}=rv;nav(a.kind==='pyq'?'pyq':'mock');stop();con
  ${R.filter(keep).map(r=>{const q=byNo[r.no];const sel=r.selected?LET.indexOf(r.selected):-1,cor=LET.indexOf(r.correctAnswer);
   const col=r.status==='correct'?'var(--ok)':r.status==='wrong'?'var(--bad)':'var(--mut)';
   return `<article class="card"><div class="row" style="gap:6px;margin-bottom:8px">${q?chips(q):''}<span class="chip" style="color:${col}">${r.status==='skipped'?'Unanswered':r.status==='correct'?'Correct':'Wrong'}</span><span class="chip">${hms(r.timeSpentSec)}</span></div>
-  ${q?`<div class="qtext"><p><b>Q${r.no}.</b></p>${qHtml(q)}</div>${q.options.map((o,k)=>`<div class="opt${k===cor?' ok':k===sel?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${esc(o)}${k===sel?' <span class="mut small">(your answer)</span>':''}${k===cor?' <span class="small" style="color:var(--ok)">(correct answer)</span>':''}</span></div>`).join('')}${expHtml(q)}`:`<p><b>Q${r.no}</b> · Your answer: ${r.selected||'—'} · Correct answer: ${r.correctAnswer}</p>`}</article>`}).join('')||'<p class="mut">No questions in this filter.</p>'}
+  ${q?`<div class="qtext"><p><b>Q${r.no}.</b></p>${qHtml(q)}</div>${q.options.map((o,k)=>`<div class="opt${k===cor?' ok':k===sel?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${optHtml(q,k)}${k===sel?' <span class="mut small">(your answer)</span>':''}${k===cor?' <span class="small" style="color:var(--ok)">(correct answer)</span>':''}</span></div>`).join('')}${expHtml(q)}`:`<p><b>Q${r.no}</b> · Your answer: ${r.selected||'—'} · Correct answer: ${r.correctAnswer}</p>`}</article>`}).join('')||'<p class="mut">No questions in this filter.</p>'}
  <div class="row" style="margin:20px 0 40px"><a class="btn p" href="${a.kind==='pyq'?'#/pyq':'#/mock'}">Back to ${a.kind==='pyq'?'PYQs':'tests'}</a><a class="btn" href="#/progress">My progress</a>${t?`<a class="btn" href="#/test/${encodeURIComponent(a.file)}">Retake</a>`:''}</div></div>`;
  scrollTo(0,0);
 }

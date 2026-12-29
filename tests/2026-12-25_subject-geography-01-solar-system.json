@@ -882,6 +882,12 @@
     "Triton",
     "Callisto"
    ],
+   "options_hi": [
+    "टाइटन",
+    "गैनिमीड",
+    "ट्राइटन",
+    "कैलिस्टो"
+   ],
    "answer": "B",
    "explanation": "Ganymede (Jupiter) is the largest moon; Titan (Saturn) is second.",
    "explanation_hi": "गैनिमीड (बृहस्पति) सबसे बड़ा उपग्रह है; टाइटन (शनि) दूसरे स्थान पर है।"
@@ -913,6 +919,12 @@
     "Varanasi",
     "Lucknow",
     "Mirzapur"
+   ],
+   "options_hi": [
+    "प्रयागराज",
+    "वाराणसी",
+    "लखनऊ",
+    "मिर्ज़ापुर"
    ],
    "answer": "D",
    "explanation": "82°30′ E passes near Mirzapur; IST = GMT + 5 h 30 min. It also passes through MP, Chhattisgarh, Odisha and Andhra Pradesh.",

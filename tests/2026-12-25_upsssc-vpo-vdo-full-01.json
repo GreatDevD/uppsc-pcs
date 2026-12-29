@@ -191,6 +191,13 @@
     "Central Water Commission",
     "None of the above"
    ],
+   "options_hi": [
+    "राष्ट्रीय आपदा प्रबंधन प्राधिकरण",
+    "भारतीय अंतरिक्ष अनुसंधान संगठन",
+    "भारतीय सर्वेक्षण विभाग",
+    "केंद्रीय जल आयोग",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "It is based on the Common Alerting Protocol and was developed by C-DOT.",
    "explanation_hi": "यह कॉमन अलर्टिंग प्रोटोकॉल पर आधारित है और C-DOT ने इसे विकसित किया।"
@@ -207,6 +214,13 @@
     "William and Charlotte Wiser",
     "Oscar Lewis",
     "None of the above"
+   ],
+   "options_hi": [
+    "एस.सी. दुबे",
+    "एम.एन. श्रीनिवास",
+    "विलियम और शार्लोट वाइज़र",
+    "ऑस्कर लुईस",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "It is about Karimpur village (Mainpuri). Dube wrote 'Indian Village' and Srinivas 'The Remembered Village'.",
@@ -225,6 +239,13 @@
     "1986",
     "None of the above"
    ],
+   "options_hi": [
+    "1952",
+    "1957",
+    "1978",
+    "1986",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "It suggested three-tier Panchayati Raj. Ashok Mehta reported in 1978 and L.M. Singhvi in 1986.",
    "explanation_hi": "इसने त्रिस्तरीय पंचायती राज सुझाया। अशोक मेहता समिति 1978 और एल.एम. सिंघवी समिति 1986 की है।"
@@ -241,6 +262,13 @@
     "Lysosome",
     "Golgi body",
     "None of the above"
+   ],
+   "options_hi": [
+    "माइटोकॉन्ड्रिया",
+    "राइबोसोम",
+    "लाइसोसोम",
+    "गॉल्जी काय",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "Lysosomes hold digestive enzymes.",
@@ -259,6 +287,13 @@
     "SVAMITVA – 2020",
     "None of the above"
    ],
+   "options_hi": [
+    "राष्ट्रीय ग्रामीण आजीविका मिशन – 2011",
+    "अंत्योदय अन्न योजना – 2010",
+    "पीएम आवास योजना-ग्रामीण – 2016",
+    "स्वामित्व योजना – 2020",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "Antyodaya Anna Yojana began in December 2000.",
    "explanation_hi": "अंत्योदय अन्न योजना दिसंबर 2000 में शुरू हुई।"
@@ -275,6 +310,13 @@
     "Ozone depletion",
     "Acid rain",
     "None of the above"
+   ],
+   "options_hi": [
+    "ध्वनि प्रदूषण",
+    "सुपोषण (यूट्रोफिकेशन)",
+    "ओज़ोन क्षरण",
+    "अम्लीय वर्षा",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "Sulphuric acid turns marble (calcium carbonate) into calcium sulphate.",
@@ -293,6 +335,13 @@
     "Kshettra Panchayat",
     "None of the above"
    ],
+   "options_hi": [
+    "नगर पंचायत",
+    "ग्राम पंचायत",
+    "जिला पंचायत",
+    "क्षेत्र पंचायत",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "A Nagar Panchayat is an urban local body.",
    "explanation_hi": "नगर पंचायत एक शहरी स्थानीय निकाय है।"
@@ -309,6 +358,13 @@
     "Methane",
     "Sulphur hexafluoride",
     "None of the above"
+   ],
+   "options_hi": [
+    "आर्गन",
+    "नाइट्रस ऑक्साइड",
+    "मीथेन",
+    "सल्फर हेक्साफ्लोराइड",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "Argon does not absorb infrared radiation.",
@@ -327,6 +383,13 @@
     "Justice Ravi Ranjan",
     "None of the above"
    ],
+   "options_hi": [
+    "न्यायमूर्ति विद्युत रंजन सारंगी",
+    "न्यायमूर्ति वी. रामसुब्रमण्यन",
+    "न्यायमूर्ति रंजीत मोरे",
+    "न्यायमूर्ति रवि रंजन",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "He is a former Chief Justice of the Jharkhand High Court. The Tribunal is under the National Sports Governance Act, 2025.",
    "explanation_hi": "वे झारखंड उच्च न्यायालय के पूर्व मुख्य न्यायाधीश हैं। न्यायाधिकरण राष्ट्रीय खेल प्रशासन अधिनियम, 2025 के अंतर्गत है।"
@@ -344,6 +407,13 @@
     "Paul Berg",
     "None of the above"
    ],
+   "options_hi": [
+    "कैरी मुलिस",
+    "फ्रेडरिक सेंगर",
+    "एलेक जेफ्रीज़",
+    "पॉल बर्ग",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "He got the Chemistry Nobel in 1993. Alec Jeffreys developed DNA fingerprinting.",
    "explanation_hi": "उन्हें 1993 में रसायन का नोबेल मिला। एलेक जेफ्रीज ने DNA फिंगरप्रिंटिंग विकसित की।"
@@ -360,6 +430,13 @@
     "Beas",
     "Jhelum",
     "None of the above"
+   ],
+   "options_hi": [
+    "रावी",
+    "सतलुज",
+    "ब्यास",
+    "झेलम",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "Ravi – Parushni, Jhelum – Vitasta, Sutlej – Shutudri, Chenab – Asikni.",
@@ -390,6 +467,13 @@
     "1, 2 and 3",
     "None of the above"
    ],
+   "options_hi": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "Its secretariat is in New Delhi. It was launched at the UN Climate Action Summit, New York.",
    "explanation_hi": "इसका सचिवालय नई दिल्ली में है। इसकी घोषणा न्यूयॉर्क के UN जलवायु कार्रवाई सम्मेलन में हुई।"
@@ -406,6 +490,13 @@
     "Ranganath Misra",
     "Fazal Ali",
     "None of the above"
+   ],
+   "options_hi": [
+    "बी.पी. मंडल",
+    "राजिंदर सच्चर",
+    "रंगनाथ मिश्र",
+    "फ़ज़ल अली",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "E",
    "explanation": "It was Kaka Kalelkar, who is not in (A)–(D). B.P. Mandal headed the second commission (1979).",
@@ -424,6 +515,13 @@
     "₹50 lakh",
     "None of the above"
    ],
+   "options_hi": [
+    "₹5 लाख",
+    "₹10 लाख",
+    "₹20 लाख",
+    "₹50 लाख",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "It covers loans above ₹10 lakh and up to ₹20 lakh for those who repaid a Tarun loan.",
    "explanation_hi": "इसमें तरुण ऋण चुका चुके उद्यमियों को ₹10 लाख से अधिक और ₹20 लाख तक ऋण मिलता है।"
@@ -440,6 +538,13 @@
     "Maria Corina Machado",
     "Navi Pillay",
     "None of the above"
+   ],
+   "options_hi": [
+    "ऐन कार्सन",
+    "निहोन हिदानक्यो",
+    "मारिया कोरिना मचाडो",
+    "नवी पिल्लै",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "Navanethem Pillay is from South Africa. Anne Carson won the Literature prize; Machado (2025) and Nihon Hidankyo (2024) are earlier Peace winners.",
@@ -458,6 +563,13 @@
     "Hindustan Aeronautics Limited",
     "None of the above"
    ],
+   "options_hi": [
+    "डीआरडीओ",
+    "भारत इलेक्ट्रॉनिक्स लिमिटेड",
+    "भारतीय विमानपत्तन प्राधिकरण",
+    "हिंदुस्तान एयरोनॉटिक्स लिमिटेड",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "It makes GPS signals more accurate, mainly for air navigation.",
    "explanation_hi": "यह मुख्यतः वायु नेविगेशन के लिए GPS संकेतों को अधिक सटीक बनाता है।"
@@ -474,6 +586,13 @@
     "UNESCO",
     "UNDP",
     "None of the above"
+   ],
+   "options_hi": [
+    "विश्व बैंक",
+    "विश्व आर्थिक मंच",
+    "यूनेस्को",
+    "यूएनडीपी",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "UNDP has published it since 1990; Mahbub ul Haq developed the index.",
@@ -492,6 +611,13 @@
     "Rachel Carson",
     "None of the above"
    ],
+   "options_hi": [
+    "ई.ओ. विल्सन",
+    "नॉर्मन मायर्स",
+    "रॉबर्ट मे",
+    "रेचल कार्सन",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "He gave it in 1988. Rachel Carson wrote 'Silent Spring'.",
    "explanation_hi": "उन्होंने इसे 1988 में दिया। रेचल कार्सन ने 'साइलेंट स्प्रिंग' लिखी।"
@@ -508,6 +634,13 @@
     "Ministry of Finance",
     "Reserve Bank of India",
     "None of the above"
+   ],
+   "options_hi": [
+    "राष्ट्रीय सांख्यिकी कार्यालय",
+    "नीति आयोग",
+    "वित्त मंत्रालय",
+    "भारतीय रिज़र्व बैंक",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "NITI Aayog first released it in December 2018.",
@@ -526,6 +659,13 @@
     "Robert Clive",
     "None of the above"
    ],
+   "options_hi": [
+    "हेक्टर मुनरो",
+    "हेनरी वैन्सिटार्ट",
+    "वारेन हेस्टिंग्स",
+    "रॉबर्ट क्लाइव",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "It gave the Company the Diwani of Bengal, Bihar and Orissa. Munro commanded at Buxar (1764).",
    "explanation_hi": "इससे कंपनी को बंगाल, बिहार और उड़ीसा की दीवानी मिली। मुनरो बक्सर (1764) में सेनापति था।"
@@ -542,6 +682,13 @@
     "H.V.R. Iyengar",
     "K.M. Munshi",
     "None of the above"
+   ],
+   "options_hi": [
+    "बी.एन. राव",
+    "एस.एन. मुखर्जी",
+    "एच.वी.आर. आयंगर",
+    "के.एम. मुंशी",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "S.N. Mukherjee was the chief draftsman and H.V.R. Iyengar the Secretary.",
@@ -560,6 +707,13 @@
     "114",
     "None of the above"
    ],
+   "options_hi": [
+    "70",
+    "85",
+    "106",
+    "114",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "India won 21 gold, 27 silver and 37 bronze and finished fourth. The record is 106 at Hangzhou.",
    "explanation_hi": "भारत ने 21 स्वर्ण, 27 रजत और 37 कांस्य जीते और चौथे स्थान पर रहा। रिकॉर्ड हांगझोऊ के 106 पदक हैं।"
@@ -576,6 +730,13 @@
     "Paul Vidal de la Blache",
     "Friedrich Ratzel",
     "None of the above"
+   ],
+   "options_hi": [
+    "एलेन सेम्पल",
+    "ग्रिफ़िथ टेलर",
+    "पॉल विडाल डी ला ब्लाश",
+    "फ्रेडरिक रैटज़ेल",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "Ratzel and Semple are linked with determinism, Griffith Taylor with neo-determinism.",
@@ -594,6 +755,13 @@
     "Dinabandhu Mitra",
     "None of the above"
    ],
+   "options_hi": [
+    "बंकिम चंद्र चटर्जी",
+    "माइकल मधुसूदन दत्त",
+    "हरीश चंद्र मुखर्जी",
+    "दीनबंधु मित्र",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "It was published in 1860. Harish Chandra Mukherjee supported the ryots through the Hindoo Patriot.",
    "explanation_hi": "यह 1860 में प्रकाशित हुआ। हरीश चंद्र मुखर्जी ने 'हिंदू पैट्रियट' से किसानों का समर्थन किया।"
@@ -610,6 +778,13 @@
     "Section 44",
     "Section 46",
     "None of the above"
+   ],
+   "options_hi": [
+    "धारा 3",
+    "धारा 14",
+    "धारा 44",
+    "धारा 46",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "Section 3 – NDMA; 14 – SDMA; 44 – National Disaster Response Force; 46 – the Fund.",
@@ -640,6 +815,13 @@
     "1, 3, 2, 4",
     "None of the above"
    ],
+   "options_hi": [
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "1, 3, 2, 4",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "Shiwalik (Himalayan foothills), Vindhya, Satpura, then Nilgiri.",
    "explanation_hi": "शिवालिक (हिमालय की तलहटी), विंध्य, सतपुड़ा, फिर नीलगिरि।"
@@ -656,6 +838,13 @@
     "Hydrofluorocarbons (HFCs)",
     "Methane",
     "None of the above"
+   ],
+   "options_hi": [
+    "कार्बन डाइऑक्साइड",
+    "दीर्घस्थायी कार्बनिक प्रदूषक",
+    "हाइड्रोफ्लोरोकार्बन (HFCs)",
+    "मीथेन",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "HFCs do not harm ozone but are strong greenhouse gases.",
@@ -674,6 +863,13 @@
     "Calcutta, 1917",
     "None of the above"
    ],
+   "options_hi": [
+    "कानपुर, 1925",
+    "गुवाहाटी, 1926",
+    "बेलगाँव, 1924",
+    "कलकत्ता, 1917",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "She was the first Indian woman president. Annie Besant presided in 1917 and Gandhi in 1924.",
    "explanation_hi": "वे पहली भारतीय महिला अध्यक्ष थीं। 1917 में एनी बेसेंट और 1924 में गांधीजी अध्यक्ष थे।"
@@ -690,6 +886,13 @@
     "61st",
     "73rd",
     "None of the above"
+   ],
+   "options_hi": [
+    "42वाँ",
+    "44वाँ",
+    "61वाँ",
+    "73वाँ",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "The 61st Amendment Act, 1988 amended Article 326; it came into force in 1989.",
@@ -708,6 +911,13 @@
     "Gopal Krishna Gokhale",
     "None of the above"
    ],
+   "options_hi": [
+    "एम.जी. रानाडे",
+    "लाला लाजपत राय",
+    "बाल गंगाधर तिलक",
+    "गोपाल कृष्ण गोखले",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "Gokhale founded it at Poona. Lajpat Rai founded the Servants of the People Society in 1921.",
    "explanation_hi": "गोखले ने इसे पूना में स्थापित किया। लाजपत राय ने 1921 में सर्वेंट्स ऑफ द पीपल सोसाइटी बनाई।"
@@ -724,6 +934,13 @@
     "Ministry of Agriculture and Farmers Welfare",
     "Ministry of Rural Development",
     "None of the above"
+   ],
+   "options_hi": [
+    "गृह मंत्रालय",
+    "पंचायती राज मंत्रालय",
+    "कृषि एवं किसान कल्याण मंत्रालय",
+    "ग्रामीण विकास मंत्रालय",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "It is used for planning, accounting and monitoring of Panchayats; launched on 24 April 2020.",
@@ -742,6 +959,13 @@
     "Aircraft carrier",
     "None of the above"
    ],
+   "options_hi": [
+    "सर्वेक्षण पोत",
+    "परमाणु ऊर्जा चालित बैलिस्टिक मिसाइल पनडुब्बी",
+    "स्टील्थ फ्रिगेट",
+    "विमानवाहक पोत",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "It is the second submarine of the Arihant class.",
    "explanation_hi": "यह अरिहंत श्रेणी की दूसरी पनडुब्बी है।"
@@ -759,6 +983,13 @@
     "Harrod–Domar model",
     "None of the above"
    ],
+   "options_hi": [
+    "राव–मनमोहन मॉडल",
+    "गाडगिल फॉर्मूला",
+    "महालनोबिस मॉडल",
+    "हैरोड–डोमर मॉडल",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "The Second Plan was based on the Mahalanobis model.",
    "explanation_hi": "दूसरी योजना महालनोबिस मॉडल पर आधारित थी।"
@@ -775,6 +1006,13 @@
     "Gulf of Mannar",
     "Nanda Devi",
     "None of the above"
+   ],
+   "options_hi": [
+    "नीलगिरि",
+    "सुंदरबन",
+    "मन्नार की खाड़ी",
+    "नंदा देवी",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "It covers parts of Tamil Nadu, Kerala and Karnataka.",
@@ -853,6 +1091,13 @@
     "₹138 crore",
     "None of the above"
    ],
+   "options_hi": [
+    "₹84 करोड़",
+    "₹108 करोड़",
+    "₹126 करोड़",
+    "₹138 करोड़",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "22% = 66, so 1% = 3. Roads + health = 42% = ₹126 crore.",
    "explanation_hi": "22% = 66, अतः 1% = 3। सड़क + स्वास्थ्य = 42% = ₹126 करोड़।"
@@ -929,6 +1174,13 @@
     "₹36 crore",
     "₹54 crore",
     "None of the above"
+   ],
+   "options_hi": [
+    "₹18 करोड़",
+    "₹27 करोड़",
+    "₹36 करोड़",
+    "₹54 करोड़",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "Difference 6% of 450 = ₹27 crore.",
@@ -1007,6 +1259,13 @@
     "₹300 crore",
     "None of the above"
    ],
+   "options_hi": [
+    "₹250 करोड़",
+    "₹280 करोड़",
+    "₹320 करोड़",
+    "₹300 करोड़",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "6% = 18, so 100% = ₹300 crore.",
    "explanation_hi": "6% = 18, अतः 100% = ₹300 करोड़।"
@@ -1084,6 +1343,13 @@
     "₹80 crore",
     "None of the above"
    ],
+   "options_hi": [
+    "₹70 करोड़",
+    "₹65 करोड़",
+    "₹75 करोड़",
+    "₹80 करोड़",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "14% = 35; water + others = 28% = ₹70 crore.",
    "explanation_hi": "14% = 35; जलापूर्ति + अन्य = 28% = ₹70 करोड़।"
@@ -1160,6 +1426,13 @@
     "90°",
     "100.8°",
     "None of the above"
+   ],
+   "options_hi": [
+    "28°",
+    "79.2°",
+    "90°",
+    "100.8°",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "28% of 360° = 100.8°.",
@@ -1252,6 +1525,13 @@
     "8 : 7",
     "None of the above"
    ],
+   "options_hi": [
+    "17 : 15",
+    "15 : 17",
+    "6 : 5",
+    "8 : 7",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "Wheat 340, rice 300; 340 : 300 = 17 : 15.",
    "explanation_hi": "गेहूँ 340, चावल 300; 340 : 300 = 17 : 15।"
@@ -1342,6 +1622,13 @@
     "50%",
     "66.7%",
     "None of the above"
+   ],
+   "options_hi": [
+    "24%",
+    "33.3%",
+    "50%",
+    "66.7%",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "(72 − 48) ÷ 48 × 100 = 50%.",
@@ -1434,6 +1721,13 @@
     "50",
     "None of the above"
    ],
+   "options_hi": [
+    "45.5",
+    "47.25",
+    "48.5",
+    "50",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "(36 + 45 + 60 + 48) ÷ 4 = 189 ÷ 4 = 47.25.",
    "explanation_hi": "(36 + 45 + 60 + 48) ÷ 4 = 189 ÷ 4 = 47.25।"
@@ -1524,6 +1818,13 @@
     "298",
     "288",
     "None of the above"
+   ],
+   "options_hi": [
+    "268",
+    "278",
+    "298",
+    "288",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "84 + 114 + 90 = 288.",
@@ -1616,6 +1917,13 @@
     "25%",
     "None of the above"
    ],
+   "options_hi": [
+    "20%",
+    "18%",
+    "22.5%",
+    "25%",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "60 ÷ 300 × 100 = 20%.",
    "explanation_hi": "60 ÷ 300 × 100 = 20%।"
@@ -1632,6 +1940,13 @@
     "Vitamin B12",
     "Iron",
     "None of the above"
+   ],
+   "options_hi": [
+    "विटामिन C",
+    "बीटा-कैरोटीन (विटामिन A का स्रोत)",
+    "विटामिन B12",
+    "लोहा (आयरन)",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "The body changes beta-carotene into vitamin A.",
@@ -1650,6 +1965,13 @@
     "National Informatics Centre",
     "None of the above"
    ],
+   "options_hi": [
+    "भारतीय भूवैज्ञानिक सर्वेक्षण",
+    "इसरो",
+    "भारतीय सर्वेक्षण विभाग",
+    "राष्ट्रीय सूचना विज्ञान केंद्र",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "The Ministry of Panchayati Raj is the nodal ministry; owners get property cards (Gharauni in UP).",
    "explanation_hi": "पंचायती राज मंत्रालय नोडल मंत्रालय है; स्वामियों को संपत्ति कार्ड (उ.प्र. में घरौनी) मिलता है।"
@@ -1666,6 +1988,13 @@
     "Insurance of crops",
     "Training community volunteers in disaster response",
     "None of the above"
+   ],
+   "options_hi": [
+    "बाढ़ प्रभावित किसानों को ऋण देना",
+    "चक्रवात आश्रय बनाना",
+    "फसलों का बीमा",
+    "आपदा मोचन में सामुदायिक स्वयंसेवकों को प्रशिक्षण देना",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "Volunteers are trained in rescue and first response in disaster-prone districts.",
@@ -1684,6 +2013,13 @@
     "Dadabhai Naoroji",
     "None of the above"
    ],
+   "options_hi": [
+    "पी.सी. महालनोबिस",
+    "वी.के.आर.वी. राव",
+    "डी.आर. गाडगिल",
+    "दादाभाई नौरोजी",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "Gadgil and V.K.R.V. Rao were its members. Naoroji made the first estimate of national income.",
    "explanation_hi": "गाडगिल और वी.के.आर.वी. राव इसके सदस्य थे। नौरोजी ने राष्ट्रीय आय का पहला अनुमान लगाया।"
@@ -1700,6 +2036,13 @@
     "Meri Panchayat, Meri Pehchan",
     "Sashakt Panchayat, Sarvangeen Vikas",
     "None of the above"
+   ],
+   "options_hi": [
+    "पंचायत से पार्लियामेंट तक",
+    "गाँव बढ़े तो देश बढ़े",
+    "मेरी पंचायत, मेरी पहचान",
+    "सशक्त पंचायत, सर्वांगीण विकास",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "The national event was held at Vigyan Bhawan, New Delhi, on 24 April 2026.",
@@ -1718,6 +2061,13 @@
     "15 August 2008",
     "None of the above"
    ],
+   "options_hi": [
+    "26 जनवरी 2009",
+    "24 अप्रैल 2010",
+    "2 अक्टूबर 2009",
+    "15 अगस्त 2008",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "It aims to give justice at the doorstep in rural areas.",
    "explanation_hi": "इसका उद्देश्य ग्रामीण क्षेत्रों में घर के पास न्याय देना है।"
@@ -1734,6 +2084,13 @@
     "Garba",
     "Chhath",
     "None of the above"
+   ],
+   "options_hi": [
+    "मेहंदी",
+    "दीपावली",
+    "गरबा",
+    "छठ",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "India’s tally rose to 17. Garba was inscribed in 2023 and Deepavali in 2025.",
@@ -1752,6 +2109,13 @@
     "North Andaman and Middle Andaman",
     "None of the above"
    ],
+   "options_hi": [
+    "लिटिल अंडमान और कार निकोबार",
+    "दक्षिण अंडमान और लिटिल अंडमान",
+    "मिनिकॉय और मालदीव",
+    "उत्तरी अंडमान और मध्य अंडमान",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "Little Andaman and Car Nicobar are separated by the Ten Degree Channel; Minicoy and Maldives by the Eight Degree Channel.",
    "explanation_hi": "लिटिल अंडमान और कार निकोबार के बीच दस डिग्री चैनल है; मिनिकॉय और मालदीव के बीच आठ डिग्री चैनल।"
@@ -1768,6 +2132,13 @@
     "Eugene Odum",
     "Ernst Haeckel",
     "None of the above"
+   ],
+   "options_hi": [
+    "चार्ल्स एल्टन",
+    "ए.जी. टैन्सले",
+    "यूजीन ओडम",
+    "अर्न्स्ट हैकेल",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "Haeckel coined the word 'ecology'.",
@@ -1786,6 +2157,13 @@
     "June 2015",
     "None of the above"
    ],
+   "options_hi": [
+    "अक्टूबर 2014",
+    "अगस्त 2014",
+    "जनवरी 2016",
+    "जून 2015",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "It was launched on 25 June 2015 along with AMRUT; 100 cities were selected.",
    "explanation_hi": "यह 25 जून 2015 को अमृत के साथ शुरू हुआ; 100 शहर चुने गए।"
@@ -1802,6 +2180,13 @@
     "Lord Chelmsford",
     "Stafford Cripps",
     "None of the above"
+   ],
+   "options_hi": [
+    "न्यायमूर्ति रौलट",
+    "लॉर्ड हंटर",
+    "लॉर्ड चेम्सफोर्ड",
+    "स्टैफ़ोर्ड क्रिप्स",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "The Disorders Inquiry Committee (1919) is known as the Hunter Committee.",
@@ -1820,6 +2205,13 @@
     "Ctrl + Shift + T",
     "None of the above"
    ],
+   "options_hi": [
+    "Ctrl + Alt + F",
+    "Ctrl + Shift + D",
+    "Ctrl + Shift + E",
+    "Ctrl + Shift + T",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "Ctrl+Alt+F inserts a footnote and Ctrl+Shift+D applies double underline.",
    "explanation_hi": "Ctrl+Alt+F फुटनोट और Ctrl+Shift+D दोहरी रेखांकन के लिए है।"
@@ -1836,6 +2228,13 @@
     "FORTRAN",
     "C",
     "None of the above"
+   ],
+   "options_hi": [
+    "पास्कल",
+    "PL/I",
+    "फोरट्रान",
+    "C",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "UNIX was first written in assembly language at Bell Labs.",
@@ -1854,6 +2253,13 @@
     "Alt + F4",
     "None of the above"
    ],
+   "options_hi": [
+    "Shift + F5",
+    "F5",
+    "Ctrl + M",
+    "Alt + F4",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "F5 starts from the first slide and Ctrl+M adds a new slide.",
    "explanation_hi": "F5 पहली स्लाइड से शुरू करता है और Ctrl+M नई स्लाइड जोड़ता है।"
@@ -1870,6 +2276,13 @@
     "Inserts the current time",
     "Inserts the current date",
     "None of the above"
+   ],
+   "options_hi": [
+    "चुनी हुई पंक्ति को छिपाता है",
+    "Format Cells खोलता है",
+    "वर्तमान समय डालता है",
+    "वर्तमान तिथि डालता है",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "Ctrl+Shift+; inserts the time, Ctrl+9 hides rows and Ctrl+1 opens Format Cells.",
@@ -1888,6 +2301,13 @@
     "Formulas",
     "None of the above"
    ],
+   "options_hi": [
+    "डेटा",
+    "व्यू",
+    "पेज लेआउट",
+    "फ़ॉर्मूला",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "It keeps chosen rows and columns in view while scrolling.",
    "explanation_hi": "यह स्क्रॉल करते समय चुनी पंक्तियों और स्तंभों को दिखाए रखता है।"
@@ -1904,6 +2324,13 @@
     "Douglas Engelbart",
     "Jack Kilby",
     "None of the above"
+   ],
+   "options_hi": [
+    "क्रिस्टोफर शोल्स",
+    "एलन शुगार्ट",
+    "डगलस एंगेलबार्ट",
+    "जैक किल्बी",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "Sholes – typewriter with QWERTY keyboard; Kilby – integrated circuit; Shugart – floppy disk work at IBM.",
@@ -1922,6 +2349,13 @@
     "Mozilla Firefox",
     "None of the above"
    ],
+   "options_hi": [
+    "अपाचे HTTP सर्वर",
+    "सफ़ारी",
+    "ओपेरा",
+    "मोज़िला फ़ायरफ़ॉक्स",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "Apache is web server software.",
    "explanation_hi": "अपाचे एक वेब सर्वर सॉफ्टवेयर है।"
@@ -1938,6 +2372,13 @@
     "Flume",
     "Hive",
     "None of the above"
+   ],
+   "options_hi": [
+    "यार्न",
+    "एचडीएफएस",
+    "फ्लूम",
+    "हाइव",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "HDFS is for storage, Hive for SQL-like queries and Flume for collecting log data.",
@@ -1956,6 +2397,13 @@
     ".pptx",
     "None of the above"
    ],
+   "options_hi": [
+    ".odt",
+    ".ods",
+    ".odg",
+    ".pptx",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "E",
    "explanation": "It is .odp, which is not among (A)–(D). .odt – Writer, .ods – Calc, .odg – Draw.",
    "explanation_hi": "यह .odp है, जो (A) से (D) में नहीं है। .odt – Writer, .ods – Calc, .odg – Draw।"
@@ -1972,6 +2420,13 @@
     "802.3",
     "802.11",
     "None of the above"
+   ],
+   "options_hi": [
+    "802.15.1",
+    "802.16",
+    "802.3",
+    "802.11",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "802.3 – Ethernet, 802.15.1 – Bluetooth, 802.16 – WiMAX.",
@@ -1990,6 +2445,13 @@
     "Meta",
     "None of the above"
    ],
+   "options_hi": [
+    "माइक्रोसॉफ्ट",
+    "गूगल",
+    "ओपनएआई",
+    "मेटा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "The Google Brain team released it in 2015. PyTorch came from Meta (Facebook).",
    "explanation_hi": "Google Brain टीम ने इसे 2015 में जारी किया। PyTorch मेटा (फेसबुक) ने बनाया।"
@@ -2006,6 +2468,13 @@
     "Electrical Number Indicator and Computer",
     "Electronic Numerical Integrator and Computer",
     "None of the above"
+   ],
+   "options_hi": [
+    "इलेक्ट्रॉनिक न्यूमेरिकल इंडिकेटर एंड कैलकुलेटर",
+    "इलेक्ट्रॉनिक नेटवर्क इंटीग्रेटर एंड कैलकुलेटर",
+    "इलेक्ट्रिकल नंबर इंडिकेटर एंड कंप्यूटर",
+    "इलेक्ट्रॉनिक न्यूमेरिकल इंटीग्रेटर एंड कंप्यूटर",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "It was completed in 1945 by Eckert and Mauchly.",
@@ -2024,6 +2493,13 @@
     "Defragmentation",
     "None of the above"
    ],
+   "options_hi": [
+    "स्पूलिंग",
+    "फ़ॉर्मेटिंग",
+    "पोस्ट",
+    "डीफ़्रैगमेंटेशन",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "POST means Power-On Self-Test; it is run by the BIOS/UEFI.",
    "explanation_hi": "POST अर्थात Power-On Self-Test; इसे BIOS/UEFI चलाता है।"
@@ -2040,6 +2516,13 @@
     "John McCarthy",
     "Geoffrey Hinton",
     "None of the above"
+   ],
+   "options_hi": [
+    "मार्विन मिंस्की",
+    "एलन ट्यूरिंग",
+    "जॉन मैकार्थी",
+    "जेफ्री हिंटन",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "Turing proposed the Turing Test in 1950. Hinton is known for deep learning.",
@@ -2058,6 +2541,13 @@
     "Ministry of Home Affairs",
     "None of the above"
    ],
+   "options_hi": [
+    "रक्षा मंत्रालय",
+    "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय",
+    "संचार मंत्रालय",
+    "गृह मंत्रालय",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "I4C (Indian Cyber Crime Coordination Centre) is under the Home Ministry.",
    "explanation_hi": "I4C (भारतीय साइबर अपराध समन्वय केंद्र) गृह मंत्रालय के अंतर्गत है।"
@@ -2074,6 +2564,13 @@
     "Major Dhyan Chand",
     "K.D. Singh Babu",
     "None of the above"
+   ],
+   "options_hi": [
+    "गुरु हनुमान",
+    "मोहम्मद शाहिद",
+    "मेजर ध्यानचंद",
+    "के.डी. सिंह बाबू",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "Dhyan Chand was born at Prayagraj. The Lucknow stadium is named after K.D. Singh Babu.",
@@ -2092,6 +2589,13 @@
     "Kosala",
     "None of the above"
    ],
+   "options_hi": [
+    "दक्षिण पांचाल",
+    "उत्तर पांचाल",
+    "वत्स",
+    "कोसल",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "South Panchala – Kampilya; Vatsa – Kaushambi; Kosala – Shravasti.",
    "explanation_hi": "दक्षिण पांचाल – काम्पिल्य; वत्स – कौशाम्बी; कोसल – श्रावस्ती।"
@@ -2108,6 +2612,13 @@
     "Amethi",
     "Sambhal",
     "None of the above"
+   ],
+   "options_hi": [
+    "शामली",
+    "हापुड़",
+    "अमेठी",
+    "संभल",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "Hapur was Panchsheel Nagar and Sambhal was Bhim Nagar.",
@@ -2138,6 +2649,13 @@
     "1, 2 and 3",
     "None of the above"
    ],
+   "options_hi": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "All three are correct. The link expressway meets it in Azamgarh district.",
    "explanation_hi": "तीनों सही हैं। लिंक एक्सप्रेसवे आजमगढ़ जनपद में इससे मिलता है।"
@@ -2154,6 +2672,13 @@
     "Lotus",
     "Kadamb",
     "None of the above"
+   ],
+   "options_hi": [
+    "पलाश",
+    "गेंदा",
+    "कमल",
+    "कदंब",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "The State tree is Ashok.",
@@ -2172,6 +2697,13 @@
     "Unnao",
     "None of the above"
    ],
+   "options_hi": [
+    "रायबरेली",
+    "हरदोई",
+    "इटावा",
+    "उन्नाव",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "It is a Ramsar site. Samaspur is in Raebareli and Sandi in Hardoi.",
    "explanation_hi": "यह एक रामसर स्थल है। समसपुर रायबरेली में और सांडी हरदोई में है।"
@@ -2188,6 +2720,13 @@
     "Muzaffarnagar and Bijnor",
     "Gonda and Bahraich",
     "None of the above"
+   ],
+   "options_hi": [
+    "मैनपुरी और इटावा",
+    "आगरा और मथुरा",
+    "मुज़फ़्फ़रनगर और बिजनौर",
+    "गोंडा और बहराइच",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "It was formed by the Madhya Ganga Barrage and lies in Hastinapur Wildlife Sanctuary.",
@@ -2206,6 +2745,13 @@
     "15 August 2017",
     "None of the above"
    ],
+   "options_hi": [
+    "1 अप्रैल 2019",
+    "2 अक्टूबर 2018",
+    "24 जनवरी 2018",
+    "15 अगस्त 2017",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "It was launched on the first Uttar Pradesh Diwas celebration.",
    "explanation_hi": "यह पहले उत्तर प्रदेश दिवस समारोह पर शुरू हुई।"
@@ -2222,6 +2768,13 @@
     "Kisan Atmanirbhar Mission Aur Labh",
     "Kaushal Aur Mahila Aarthik Labh",
     "None of the above"
+   ],
+   "options_hi": [
+    "कन्या और महिला आजीविका लाभ",
+    "कर्मशील आत्मनिर्भर महिला लाभ",
+    "किसान आत्मनिर्भर मिशन और लाभ",
+    "कौशल और महिला आर्थिक लाभ",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "It gives eligible women ₹20,000 in two instalments and access to interest-free loans.",
@@ -2240,6 +2793,13 @@
     "Khan Bahadur Khan",
     "None of the above"
    ],
+   "options_hi": [
+    "अज़ीमुल्लाह ख़ान",
+    "लियाक़त अली",
+    "मौलवी अहमदुल्लाह शाह",
+    "ख़ान बहादुर ख़ान",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "C",
    "explanation": "Khan Bahadur Khan led at Bareilly and Liaquat Ali at Allahabad.",
    "explanation_hi": "खान बहादुर खान ने बरेली और लियाकत अली ने इलाहाबाद में नेतृत्व किया।"
@@ -2256,6 +2816,13 @@
     "Mirzapur",
     "Azamgarh",
     "None of the above"
+   ],
+   "options_hi": [
+    "बुलंदशहर",
+    "गोरखपुर",
+    "मिर्ज़ापुर",
+    "आज़मगढ़",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "D",
    "explanation": "It is made at Nizamabad. Gorakhpur is known for terracotta and Bulandshahr (Khurja) for ceramics.",
@@ -2274,6 +2841,13 @@
     "Betwa",
     "None of the above"
    ],
+   "options_hi": [
+    "रिहंद",
+    "चंबल",
+    "केन",
+    "बेतवा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "D",
    "explanation": "The Rihand dam (Govind Ballabh Pant Sagar) is in Sonbhadra.",
    "explanation_hi": "रिहंद बाँध (गोविंद बल्लभ पंत सागर) सोनभद्र में है।"
@@ -2290,6 +2864,13 @@
     "Banaras",
     "Jaipur",
     "None of the above"
+   ],
+   "options_hi": [
+    "रायगढ़",
+    "लखनऊ",
+    "बनारस",
+    "जयपुर",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "B",
    "explanation": "It is also called the Kalka–Bindadin gharana.",
@@ -2308,6 +2889,13 @@
     "Rohilkhand",
     "None of the above"
    ],
+   "options_hi": [
+    "ब्रज",
+    "अवध",
+    "बुंदेलखंड",
+    "रुहेलखंड",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "It is linked with Radha–Krishna. Raee is a dance of Bundelkhand.",
    "explanation_hi": "यह राधा–कृष्ण से जुड़ा है। राई बुंदेलखंड का नृत्य है।"
@@ -2324,6 +2912,13 @@
     "Marris College of Music",
     "Muir Central College",
     "None of the above"
+   ],
+   "options_hi": [
+    "कैनिंग कॉलेज",
+    "प्रयाग संगीत समिति",
+    "मैरिस कॉलेज ऑफ म्यूज़िक",
+    "म्योर सेंट्रल कॉलेज",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "C",
    "explanation": "It was named after the then Governor, Sir William Marris.",
@@ -2368,6 +2963,13 @@
     "A-1, B-3, C-2, D-4",
     "None of the above"
    ],
+   "options_hi": [
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-3, C-2, D-4",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "Anpara – Sonbhadra; Harduaganj – Aligarh; Parichha – Jhansi; Panki – Kanpur.",
    "explanation_hi": "अनपरा – सोनभद्र; हरदुआगंज – अलीगढ़; परीछा – झाँसी; पनकी – कानपुर।"
@@ -2384,6 +2986,13 @@
     "Jal Jeevan Mission",
     "Dam Safety",
     "None of the above"
+   ],
+   "options_hi": [
+    "जल संसाधन प्रबंधन",
+    "जल संचय जन भागीदारी",
+    "जल जीवन मिशन",
+    "बाँध सुरक्षा",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "Tamil Nadu was first in Jal Jeevan Mission and Andhra Pradesh in Jal Sanchay Jan Bhagidari.",
@@ -2402,6 +3011,13 @@
     "Lucknow",
     "None of the above"
    ],
+   "options_hi": [
+    "वाराणसी",
+    "आगरा",
+    "कानपुर",
+    "लखनऊ",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "B",
    "explanation": "It moved from Agra to Allahabad in 1869.",
    "explanation_hi": "यह 1869 में आगरा से इलाहाबाद लाया गया।"
@@ -2419,6 +3035,13 @@
     "Rashmi",
     "None of the above"
    ],
+   "options_hi": [
+    "आँसू",
+    "नीरजा",
+    "नीहार",
+    "रश्मि",
+    "उपर्युक्त में से कोई नहीं"
+   ],
    "answer": "A",
    "explanation": "'Aansu' is by Jaishankar Prasad.",
    "explanation_hi": "'आँसू' जयशंकर प्रसाद की रचना है।"
@@ -2435,6 +3058,13 @@
     "Jhansi",
     "Lucknow",
     "None of the above"
+   ],
+   "options_hi": [
+    "कानपुर",
+    "वाराणसी",
+    "झाँसी",
+    "लखनऊ",
+    "उपर्युक्त में से कोई नहीं"
    ],
    "answer": "A",
    "explanation": "Lucknow has the Sugarcane Research Institute and Jhansi the Grassland and Fodder Research Institute.",

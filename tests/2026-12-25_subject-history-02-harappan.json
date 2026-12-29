@@ -161,6 +161,12 @@
     "Balakot",
     "Sohagaura"
    ],
+   "options_hi": [
+    "देसलपुर",
+    "कोट दीजी",
+    "बालाकोट",
+    "सोहगौरा"
+   ],
    "explanation": "Sohagaura (Gorakhpur, UP) is known for an early copper-plate inscription. The rest are Harappan sites.",
    "explanation_hi": "सोहगौरा (गोरखपुर, उ.प्र.) प्राचीन ताम्रपत्र लेख के लिए प्रसिद्ध है। शेष हड़प्पा स्थल हैं।"
   },
@@ -469,6 +475,12 @@
     "Banawali",
     "Lothal"
    ],
+   "options_hi": [
+    "धोलावीरा",
+    "रंगपुर",
+    "बनावली",
+    "लोथल"
+   ],
    "explanation": "The painted jar is from Lothal (Gujarat), also known for its dockyard and rice husk.",
    "explanation_hi": "यह चित्रित मर्तबान लोथल (गुजरात) से है, जो गोदीबाड़े और धान की भूसी के लिए भी प्रसिद्ध है।"
   },
@@ -766,6 +778,12 @@
     "Lothal",
     "Rakhigarhi",
     "Kalibangan"
+   ],
+   "options_hi": [
+    "धोलावीरा",
+    "लोथल",
+    "राखीगढ़ी",
+    "कालीबंगा"
    ],
    "explanation": "Dholavira (Kutch, Gujarat) became India's 40th World Heritage Site in July 2021. Lothal is on the Tentative List.",
    "explanation_hi": "धोलावीरा (कच्छ, गुजरात) जुलाई 2021 में भारत का 40वाँ विश्व धरोहर स्थल बना। लोथल संभावित सूची में है।"

@@ -104,7 +104,7 @@ Use `\n` inside a string for a line break.
 
 ## Hindi (bilingual questions)
 
-Every text field of the question can have a Hindi twin with `_hi` added to its name. The site shows the whole question in English, then the whole question in Hindi, then the options. A button in the test switches between both, English only and Hindi only. **Options stay in English only.**
+Every text field of the question can have a Hindi twin with `_hi` added to its name. The site shows the whole question in English, then the whole question in Hindi, then the options in both languages. A button in the test switches between both, English only and Hindi only. Options are shown on one line as "English / हिन्दी". Word options need `options_hi` (same number, same order); the site shows "English / Hindi". Leave it out when all options are numbers, codes or shortcuts, or are standard ones ("1 and 2 only", "Both 1 and 2", "Only two", assertion–reason), which the site translates itself. In a mixed list, repeat the number or code unchanged in `options_hi`.
 
 | English field | Hindi field |
 |---|---|
@@ -115,6 +115,7 @@ Every text field of the question can have a Hindi twin with `_hi` added to its n
 | `listI` / `listII` | `listI_hi` / `listII_hi` (same order; leave out for numbers or years) |
 | `listIHeading` / `listIIHeading` | `listIHeading_hi` / `listIIHeading_hi` |
 | `items` | `items_hi` |
+| `options` | `options_hi` (e.g. `["Bahraich", …]` → `["बहराइच", …]`) |
 | `explanation` | `explanation_hi` |
 
 Standard lines left out in English ("Consider the following statements:", "Which of the statements given above is/are correct?", the assertion–reason and match instructions) get their standard Hindi automatically.
