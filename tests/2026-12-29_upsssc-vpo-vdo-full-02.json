@@ -1,0 +1,2932 @@
+{
+ "id": "2026-12-29_upsssc-vpo-vdo-full-02",
+ "title": "UPSSSC VPO VDO 2",
+ "kind": "upsssc",
+ "date": "2026-12-29",
+ "durationMinutes": 120,
+ "marksPerQuestion": 1,
+ "negativeFraction": 0.25,
+ "instructions": "100 questions, 100 marks, 2 hours. Each question has 5 options; the fifth is \"None of the above\" and can be the right answer. 1 mark for a correct answer, 0.25 deducted for a wrong one. Q1–10 Hindi, Q11–65 general subjects with data interpretation at Q45–54, Q66–80 computer, Q81–100 Uttar Pradesh. Level and question types follow the UPSSSC Lekhpal Mains paper of 21 May 2026.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "What is the correct sandhi-viched of 'महोत्सव'?",
+   "question_hi": "'महोत्सव' का सही संधि-विच्छेद है:",
+   "options": [
+    "मह + उत्सव",
+    "महो + त्सव",
+    "महा + ओत्सव",
+    "महा + उत्सव",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "Guna sandhi: आ + उ = ओ.",
+   "explanation_hi": "गुण संधि: आ + उ = ओ।"
+  },
+  {
+   "no": 2,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "'चौराहा' (चार राहों का समूह) is an example of which samas?",
+   "question_hi": "'चौराहा' (चार राहों का समूह) में कौन-सा समास है?",
+   "options": [
+    "द्वंद्व",
+    "द्विगु",
+    "कर्मधारय",
+    "अव्ययीभाव",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "The first part is a number and the whole word shows a group.",
+   "explanation_hi": "पहला पद संख्यावाचक है और पूरा पद समूह का बोध कराता है।"
+  },
+  {
+   "no": 3,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "What is the tatsam form of 'घी'?",
+   "question_hi": "'घी' का तत्सम रूप है:",
+   "options": [
+    "घ्रित",
+    "घिय",
+    "घृत",
+    "घ्रत",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "The tatsam word is घृत; घी is its tadbhav.",
+   "explanation_hi": "तत्सम शब्द घृत है; घी उसका तद्भव है।"
+  },
+  {
+   "no": 4,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "Which of the following is NOT a synonym of 'कमल'?",
+   "question_hi": "'कमल' का पर्यायवाची नहीं है:",
+   "options": [
+    "पंकज",
+    "नीरज",
+    "जलद",
+    "सरोज",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "जलद means a cloud (one that gives water).",
+   "explanation_hi": "जलद का अर्थ बादल (जल देने वाला) है।"
+  },
+  {
+   "no": 5,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "What is the meaning of the idiom 'कलेजा ठंडा होना'?",
+   "question_hi": "'कलेजा ठंडा होना' मुहावरे का अर्थ है:",
+   "options": [
+    "संतोष मिलना",
+    "बहुत डर जाना",
+    "बीमार पड़ना",
+    "निराश हो जाना",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "It is used when a person finally feels satisfied.",
+   "explanation_hi": "मन को शांति या संतोष मिलने पर इसका प्रयोग होता है।"
+  },
+  {
+   "no": 6,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "Which single word stands for 'जिसे जीता न जा सके'?",
+   "question_hi": "'जिसे जीता न जा सके' के लिए एक शब्द है:",
+   "options": [
+    "अनुपम",
+    "अजर",
+    "अज्ञेय",
+    "अजेय",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "अज्ञेय = cannot be known; अजर = never grows old; अनुपम = has no equal.",
+   "explanation_hi": "अज्ञेय = जिसे जाना न जा सके; अजर = जो बूढ़ा न हो; अनुपम = जिसकी उपमा न हो।"
+  },
+  {
+   "no": 7,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "Which suffix is used in 'लिखावट'?",
+   "question_hi": "'लिखावट' शब्द में कौन-सा प्रत्यय है?",
+   "options": [
+    "आवट",
+    "अट",
+    "वट",
+    "आहट",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "लिख + आवट = लिखावट, like सजावट and बनावट.",
+   "explanation_hi": "लिख + आवट = लिखावट, जैसे सजावट और बनावट।"
+  },
+  {
+   "no": 8,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "Which of the following spellings is correct?",
+   "question_hi": "निम्नलिखित में से शुद्ध वर्तनी कौन-सी है?",
+   "options": [
+    "कवियित्री",
+    "कवयित्री",
+    "कवियत्री",
+    "कवयत्री",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "The correct feminine form of कवि is कवयित्री.",
+   "explanation_hi": "कवि का शुद्ध स्त्रीलिंग रूप कवयित्री है।"
+  },
+  {
+   "no": 9,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "Which salutation is normally used in a demi-official letter (अर्ध-सरकारी पत्र)?",
+   "question_hi": "अर्ध-सरकारी पत्र में सामान्यतः किस संबोधन का प्रयोग होता है?",
+   "options": [
+    "सेवा में",
+    "मान्यवर",
+    "प्रिय श्री ...",
+    "महोदय",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "A demi-official letter is written to an officer by name, in a personal tone.",
+   "explanation_hi": "अर्ध-सरकारी पत्र अधिकारी को नाम से और आत्मीय शैली में लिखा जाता है।"
+  },
+  {
+   "no": 10,
+   "type": "mcq",
+   "subject": "general_hindi",
+   "question": "What is the antonym of 'कृतज्ञ'?",
+   "question_hi": "'कृतज्ञ' का विलोम है:",
+   "options": [
+    "कृतार्थ",
+    "अज्ञ",
+    "सुविज्ञ",
+    "कृपण",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "E",
+   "explanation": "The antonym is कृतघ्न, which is not among (A)–(D).",
+   "explanation_hi": "सही विलोम कृतघ्न है, जो (A) से (D) में नहीं है।"
+  },
+  {
+   "no": 11,
+   "type": "mcq",
+   "subject": "history",
+   "question": "During whose tenure as Viceroy was the Vernacular Press Act, 1878 passed?",
+   "question_hi": "वर्नाक्युलर प्रेस एक्ट, 1878 किस वायसराय के कार्यकाल में पारित हुआ?",
+   "options": [
+    "Lord Dufferin",
+    "Lord Lytton",
+    "Lord Ripon",
+    "Lord Mayo",
+    "None of the above"
+   ],
+   "options_hi": [
+    "लॉर्ड डफरिन",
+    "लॉर्ड लिटन",
+    "लॉर्ड रिपन",
+    "लॉर्ड मेयो",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "Lord Ripon repealed it in 1882.",
+   "explanation_hi": "लॉर्ड रिपन ने 1882 में इसे निरस्त किया।"
+  },
+  {
+   "no": 12,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "The Sendai Framework for Disaster Risk Reduction covers which period?",
+   "question_hi": "आपदा जोखिम न्यूनीकरण हेतु सेंदाई फ्रेमवर्क किस अवधि के लिए है?",
+   "options": [
+    "2020–2035",
+    "2005–2015",
+    "2010–2025",
+    "2015–2030",
+    "None of the above"
+   ],
+   "options_hi": [
+    "2020–2035",
+    "2005–2015",
+    "2010–2025",
+    "2015–2030",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "It was adopted in Sendai, Japan, in March 2015 and replaced the Hyogo Framework (2005–2015).",
+   "explanation_hi": "इसे मार्च 2015 में जापान के सेंदाई में अपनाया गया; इसने ह्योगो फ्रेमवर्क (2005–2015) का स्थान लिया।"
+  },
+  {
+   "no": 13,
+   "type": "mcq",
+   "subject": "rural_development",
+   "question": "How many days of wage employment does the VB-G RAM G Act, 2025 guarantee to a rural household in a financial year?",
+   "question_hi": "VB-G RAM G अधिनियम, 2025 एक ग्रामीण परिवार को वित्तीय वर्ष में कितने दिन के मजदूरी रोजगार की गारंटी देता है?",
+   "options": [
+    "150 days",
+    "125 days",
+    "100 days",
+    "200 days",
+    "None of the above"
+   ],
+   "options_hi": [
+    "150 दिन",
+    "125 दिन",
+    "100 दिन",
+    "200 दिन",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "The Act came into force on 1 July 2026 and replaced MGNREGA, which guaranteed 100 days.",
+   "explanation_hi": "यह अधिनियम 1 जुलाई 2026 से लागू हुआ और इसने 100 दिन की गारंटी वाले मनरेगा का स्थान लिया।"
+  },
+  {
+   "no": 14,
+   "type": "mcq",
+   "subject": "polity",
+   "question": "Which Article of the Constitution directs the State to organise village panchayats?",
+   "question_hi": "संविधान का कौन-सा अनुच्छेद राज्य को ग्राम पंचायतों के संगठन का निर्देश देता है?",
+   "options": [
+    "Article 40",
+    "Article 44",
+    "Article 39A",
+    "Article 48A",
+    "None of the above"
+   ],
+   "options_hi": [
+    "अनुच्छेद 40",
+    "अनुच्छेद 44",
+    "अनुच्छेद 39A",
+    "अनुच्छेद 48A",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "It is a Directive Principle. 39A is free legal aid, 44 uniform civil code, 48A environment.",
+   "explanation_hi": "यह नीति निदेशक तत्व है। 39A निःशुल्क विधिक सहायता, 44 समान नागरिक संहिता, 48A पर्यावरण से संबंधित है।"
+  },
+  {
+   "no": 15,
+   "type": "mcq",
+   "subject": "science",
+   "question": "Which launch vehicle carried India's solar mission Aditya-L1?",
+   "question_hi": "भारत के सौर मिशन आदित्य-L1 को किस प्रक्षेपण यान ने प्रक्षेपित किया?",
+   "options": [
+    "PSLV-C58",
+    "LVM3-M4",
+    "GSLV-F14",
+    "PSLV-C57",
+    "None of the above"
+   ],
+   "options_hi": [
+    "PSLV-C58",
+    "LVM3-M4",
+    "GSLV-F14",
+    "PSLV-C57",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "It was launched on 2 September 2023. LVM3-M4 carried Chandrayaan-3.",
+   "explanation_hi": "इसका प्रक्षेपण 2 सितंबर 2023 को हुआ। LVM3-M4 ने चंद्रयान-3 को प्रक्षेपित किया था।"
+  },
+  {
+   "no": 16,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Which is the highest peak of Peninsular India?",
+   "question_hi": "प्रायद्वीपीय भारत की सर्वोच्च चोटी कौन-सी है?",
+   "options": [
+    "Anamudi",
+    "Doddabetta",
+    "Mahendragiri",
+    "Dhupgarh",
+    "None of the above"
+   ],
+   "options_hi": [
+    "अनाईमुडी",
+    "डोडाबेट्टा",
+    "महेंद्रगिरि",
+    "धूपगढ़",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Anamudi (2,695 m) is in Kerala. Dhupgarh is the highest peak of the Satpura range.",
+   "explanation_hi": "अनाईमुडी (2,695 मी) केरल में है। धूपगढ़ सतपुड़ा श्रेणी की सर्वोच्च चोटी है।"
+  },
+  {
+   "no": 17,
+   "type": "mcq",
+   "subject": "current_affairs",
+   "question": "Who won the Booker Prize 2026?",
+   "question_hi": "बुकर पुरस्कार 2026 किसने जीता?",
+   "options": [
+    "David Szalay",
+    "M. John Harrison",
+    "Samantha Harvey",
+    "Yáng Shuāng-zǐ",
+    "None of the above"
+   ],
+   "options_hi": [
+    "डेविड स्ज़ेले",
+    "एम. जॉन हैरिसन",
+    "सामंथा हार्वे",
+    "यांग शुआंग-ज़ी",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "He won for the novel 'The End of Everything'. Szalay won in 2025 and Harvey in 2024.",
+   "explanation_hi": "यह पुरस्कार उपन्यास 'The End of Everything' के लिए मिला। 2025 में डेविड स्ज़ेले और 2024 में सामंथा हार्वे को यह पुरस्कार मिला था।"
+  },
+  {
+   "no": 18,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "Who is the Chairman of the 16th Finance Commission of India?",
+   "question_hi": "भारत के 16वें वित्त आयोग के अध्यक्ष कौन हैं?",
+   "options": [
+    "Y.V. Reddy",
+    "N.K. Singh",
+    "Arvind Panagariya",
+    "Vijay Kelkar",
+    "None of the above"
+   ],
+   "options_hi": [
+    "वाई.वी. रेड्डी",
+    "एन.के. सिंह",
+    "अरविंद पनगढ़िया",
+    "विजय केलकर",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "N.K. Singh headed the 15th, Y.V. Reddy the 14th and Vijay Kelkar the 13th Commission.",
+   "explanation_hi": "एन.के. सिंह 15वें, वाई.वी. रेड्डी 14वें और विजय केलकर 13वें आयोग के अध्यक्ष थे।"
+  },
+  {
+   "no": 19,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "Which of the following is NOT an in-situ method of conserving biodiversity?",
+   "question_hi": "निम्नलिखित में से कौन जैव विविधता संरक्षण की स्व-स्थाने (in-situ) विधि नहीं है?",
+   "options": [
+    "Biosphere reserve",
+    "National park",
+    "Botanical garden",
+    "Wildlife sanctuary",
+    "None of the above"
+   ],
+   "options_hi": [
+    "जैवमंडल आरक्षित क्षेत्र",
+    "राष्ट्रीय उद्यान",
+    "वानस्पतिक उद्यान",
+    "वन्यजीव अभयारण्य",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "A botanical garden protects plants outside their natural home (ex-situ).",
+   "explanation_hi": "वानस्पतिक उद्यान में पौधों का संरक्षण उनके प्राकृतिक आवास से बाहर (बाह्य-स्थाने) होता है।"
+  },
+  {
+   "no": 20,
+   "type": "mcq",
+   "subject": "history",
+   "question": "Who composed the Prayag Prashasti (Allahabad Pillar Inscription) of Samudragupta?",
+   "question_hi": "समुद्रगुप्त की प्रयाग प्रशस्ति (इलाहाबाद स्तंभ लेख) की रचना किसने की?",
+   "options": [
+    "Harishena",
+    "Banabhatta",
+    "Kalidasa",
+    "Ravikirti",
+    "None of the above"
+   ],
+   "options_hi": [
+    "हरिषेण",
+    "बाणभट्ट",
+    "कालिदास",
+    "रविकीर्ति",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Ravikirti wrote the Aihole inscription of Pulakeshin II.",
+   "explanation_hi": "रविकीर्ति ने पुलकेशिन द्वितीय का ऐहोल अभिलेख लिखा।"
+  },
+  {
+   "no": 21,
+   "type": "statements",
+   "subject": "environment",
+   "question": "With reference to the National Disaster Response Force (NDRF), consider the following statements:",
+   "question_hi": "राष्ट्रीय आपदा मोचन बल (NDRF) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It was set up under the Disaster Management Act, 2005.",
+    "It works under the Ministry of Defence.",
+    "Its battalions are drawn from the Central Armed Police Forces."
+   ],
+   "statements_hi": [
+    "इसका गठन आपदा प्रबंधन अधिनियम, 2005 के अंतर्गत हुआ।",
+    "यह रक्षा मंत्रालय के अधीन कार्य करता है।",
+    "इसकी बटालियनें केंद्रीय सशस्त्र पुलिस बलों से ली जाती हैं।"
+   ],
+   "prompt": "Which of the statements given above are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "None of the above"
+   ],
+   "options_hi": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "It works under the Ministry of Home Affairs, with NDMA guiding it.",
+   "explanation_hi": "यह गृह मंत्रालय के अधीन और NDMA के मार्गदर्शन में कार्य करता है।"
+  },
+  {
+   "no": 22,
+   "type": "mcq",
+   "subject": "rural_development",
+   "question": "Who started the Etawah Pilot Project in 1948?",
+   "question_hi": "1948 में इटावा पायलट प्रोजेक्ट किसने प्रारंभ किया?",
+   "options": [
+    "Spencer Hatch",
+    "F.L. Brayne",
+    "Rabindranath Tagore",
+    "Albert Mayer",
+    "None of the above"
+   ],
+   "options_hi": [
+    "स्पेंसर हैच",
+    "एफ.एल. ब्रेन",
+    "रवींद्रनाथ टैगोर",
+    "अल्बर्ट मेयर",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "Hatch is linked with Marthandam, Brayne with Gurgaon and Tagore with Sriniketan.",
+   "explanation_hi": "हैच मार्तंडम, ब्रेन गुड़गाँव और टैगोर श्रीनिकेतन प्रयोग से जुड़े हैं।"
+  },
+  {
+   "no": 23,
+   "type": "mcq",
+   "subject": "science",
+   "question": "Which product was the first in India to get a Geographical Indication (GI) tag?",
+   "question_hi": "भारत में भौगोलिक संकेतक (GI) टैग पाने वाला पहला उत्पाद कौन-सा था?",
+   "options": [
+    "Basmati rice",
+    "Kanchipuram silk",
+    "Alphonso mango",
+    "Darjeeling tea",
+    "None of the above"
+   ],
+   "options_hi": [
+    "बासमती चावल",
+    "कांचीपुरम सिल्क",
+    "अल्फांसो आम",
+    "दार्जिलिंग चाय",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "It was registered in 2004–05 under the GI Act, 1999.",
+   "explanation_hi": "इसका पंजीकरण 2004–05 में GI अधिनियम, 1999 के अंतर्गत हुआ।"
+  },
+  {
+   "no": 24,
+   "type": "mcq",
+   "subject": "current_affairs",
+   "question": "Who was selected in December 2026 for the Indira Gandhi Prize for Peace, Disarmament and Development 2026?",
+   "question_hi": "दिसंबर 2026 में इंदिरा गांधी शांति, निरस्त्रीकरण और विकास पुरस्कार 2026 के लिए किसे चुना गया?",
+   "options": [
+    "Ratan Tata",
+    "Graça Machel",
+    "Azim Premji",
+    "Michelle Bachelet",
+    "None of the above"
+   ],
+   "options_hi": [
+    "रतन टाटा",
+    "ग्रासा माशेल",
+    "अज़ीम प्रेमजी",
+    "मिशेल बैचलेट",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Graça Machel received the 2025 prize and Michelle Bachelet the 2024 prize.",
+   "explanation_hi": "ग्रासा माशेल को 2025 और मिशेल बैचलेट को 2024 का पुरस्कार मिला।"
+  },
+  {
+   "no": 25,
+   "type": "mcq",
+   "subject": "polity",
+   "question": "Which Schedule of the Constitution lists the 29 subjects of Panchayats?",
+   "question_hi": "संविधान की किस अनुसूची में पंचायतों के 29 विषय दिए गए हैं?",
+   "options": [
+    "Ninth Schedule",
+    "Eleventh Schedule",
+    "Twelfth Schedule",
+    "Seventh Schedule",
+    "None of the above"
+   ],
+   "options_hi": [
+    "नौवीं अनुसूची",
+    "ग्यारहवीं अनुसूची",
+    "बारहवीं अनुसूची",
+    "सातवीं अनुसूची",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "It was added by the 73rd Amendment. The Twelfth Schedule has 18 subjects of Municipalities.",
+   "explanation_hi": "इसे 73वें संशोधन ने जोड़ा। बारहवीं अनुसूची में नगरपालिकाओं के 18 विषय हैं।"
+  },
+  {
+   "no": 26,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "National Waterway-2 is located on which river?",
+   "question_hi": "राष्ट्रीय जलमार्ग-2 किस नदी पर है?",
+   "options": [
+    "Godavari",
+    "Ganga",
+    "Barak",
+    "Brahmaputra",
+    "None of the above"
+   ],
+   "options_hi": [
+    "गोदावरी",
+    "गंगा",
+    "बराक",
+    "ब्रह्मपुत्र",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "It runs from Dhubri to Sadiya in Assam. NW-1 is on the Ganga (Prayagraj–Haldia).",
+   "explanation_hi": "यह असम में धुबरी से सादिया तक है। NW-1 गंगा पर (प्रयागराज–हल्दिया) है।"
+  },
+  {
+   "no": 27,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "Minamata disease is caused by poisoning from which metal?",
+   "question_hi": "मिनामाता रोग किस धातु की विषाक्तता से होता है?",
+   "options": [
+    "Mercury",
+    "Lead",
+    "Arsenic",
+    "Cadmium",
+    "None of the above"
+   ],
+   "options_hi": [
+    "पारा",
+    "सीसा",
+    "आर्सेनिक",
+    "कैडमियम",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Cadmium causes itai-itai disease; arsenic causes blackfoot disease.",
+   "explanation_hi": "कैडमियम से इटाई-इटाई और आर्सेनिक से ब्लैकफुट रोग होता है।"
+  },
+  {
+   "no": 28,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "question_hi": "निम्नलिखित में से कौन-सा युग्म सुमेलित नहीं है?",
+   "options": [
+    "Blue Revolution – Fish",
+    "Golden Revolution – Horticulture",
+    "Yellow Revolution – Oilseeds",
+    "Grey Revolution – Jute",
+    "None of the above"
+   ],
+   "options_hi": [
+    "नीली क्रांति – मत्स्य",
+    "सुनहरी क्रांति – बागवानी",
+    "पीली क्रांति – तिलहन",
+    "धूसर क्रांति – जूट",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "The Grey Revolution is about fertilisers; jute is linked with the Golden Fibre Revolution.",
+   "explanation_hi": "धूसर क्रांति उर्वरक से संबंधित है; जूट का संबंध सुनहरे रेशे की क्रांति से है।"
+  },
+  {
+   "no": 29,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "Who is the ex-officio Chairperson of the National Disaster Management Authority (NDMA)?",
+   "question_hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) का पदेन अध्यक्ष कौन होता है?",
+   "options": [
+    "Union Home Minister",
+    "Prime Minister",
+    "Cabinet Secretary",
+    "President",
+    "None of the above"
+   ],
+   "options_hi": [
+    "केंद्रीय गृह मंत्री",
+    "प्रधानमंत्री",
+    "कैबिनेट सचिव",
+    "राष्ट्रपति",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "In a State, the Chief Minister heads the SDMA.",
+   "explanation_hi": "राज्य में SDMA का अध्यक्ष मुख्यमंत्री होता है।"
+  },
+  {
+   "no": 30,
+   "type": "mcq",
+   "subject": "history",
+   "question": "Who was the first president of the Ghadar Party, founded in 1913?",
+   "question_hi": "1913 में स्थापित ग़दर पार्टी के प्रथम अध्यक्ष कौन थे?",
+   "options": [
+    "Sohan Singh Bhakna",
+    "Rash Behari Bose",
+    "Lala Hardayal",
+    "Kartar Singh Sarabha",
+    "None of the above"
+   ],
+   "options_hi": [
+    "सोहन सिंह भकना",
+    "रास बिहारी बोस",
+    "लाला हरदयाल",
+    "करतार सिंह सराभा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Lala Hardayal was its general secretary.",
+   "explanation_hi": "लाला हरदयाल इसके महासचिव थे।"
+  },
+  {
+   "no": 31,
+   "type": "mcq",
+   "subject": "rural_development",
+   "question": "At which place did Vinoba Bhave begin the Bhoodan movement in 1951?",
+   "question_hi": "1951 में विनोबा भावे ने भूदान आंदोलन किस स्थान से प्रारंभ किया?",
+   "options": [
+    "Pochampally",
+    "Champaran",
+    "Sevagram",
+    "Bardoli",
+    "None of the above"
+   ],
+   "options_hi": [
+    "पोचमपल्ली",
+    "चंपारण",
+    "सेवाग्राम",
+    "बारदोली",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Ramachandra Reddy gave the first 100 acres there, in present-day Telangana.",
+   "explanation_hi": "वहाँ (वर्तमान तेलंगाना) रामचंद्र रेड्डी ने पहली 100 एकड़ भूमि दान की।"
+  },
+  {
+   "no": 32,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following lakes from north to south:",
+   "question_hi": "निम्नलिखित झीलों को उत्तर से दक्षिण के क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Sambhar",
+    "Vembanad",
+    "Wular",
+    "Chilika"
+   ],
+   "items_hi": [
+    "सांभर",
+    "वेम्बनाड",
+    "वुलर",
+    "चिल्का"
+   ],
+   "options": [
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4",
+    "3, 1, 4, 2",
+    "None of the above"
+   ],
+   "options_hi": [
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4",
+    "3, 1, 4, 2",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "Wular (Jammu and Kashmir), Sambhar (Rajasthan), Chilika (Odisha), Vembanad (Kerala).",
+   "explanation_hi": "वुलर (जम्मू-कश्मीर), सांभर (राजस्थान), चिल्का (ओडिशा), वेम्बनाड (केरल)।"
+  },
+  {
+   "no": 33,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "The recommendation of which committee led to the setting up of NABARD in 1982?",
+   "question_hi": "1982 में NABARD की स्थापना किस समिति की सिफारिश पर हुई?",
+   "options": [
+    "Rangarajan Committee",
+    "Nachiket Mor Committee",
+    "B. Sivaraman Committee",
+    "Narasimham Committee",
+    "None of the above"
+   ],
+   "options_hi": [
+    "रंगराजन समिति",
+    "नचिकेत मोर समिति",
+    "बी. शिवरामन समिति",
+    "नरसिम्हम समिति",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "NABARD began on 12 July 1982. The Narasimham working group (1975) led to Regional Rural Banks.",
+   "explanation_hi": "NABARD की स्थापना 12 जुलाई 1982 को हुई। नरसिम्हम कार्यदल (1975) से क्षेत्रीय ग्रामीण बैंक बने।"
+  },
+  {
+   "no": 34,
+   "type": "mcq",
+   "subject": "science",
+   "question": "Which of the following diseases is NOT caused by a virus?",
+   "question_hi": "निम्नलिखित में से कौन-सा रोग विषाणु (वायरस) से नहीं होता?",
+   "options": [
+    "Dengue",
+    "Polio",
+    "Measles",
+    "Typhoid",
+    "None of the above"
+   ],
+   "options_hi": [
+    "डेंगू",
+    "पोलियो",
+    "खसरा",
+    "टाइफाइड",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "Typhoid is caused by the bacterium Salmonella Typhi.",
+   "explanation_hi": "टाइफाइड साल्मोनेला टाइफी नामक जीवाणु से होता है।"
+  },
+  {
+   "no": 35,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "In which city was the UN climate conference COP31 held in November 2026?",
+   "question_hi": "नवंबर 2026 में संयुक्त राष्ट्र जलवायु सम्मेलन COP31 किस शहर में हुआ?",
+   "options": [
+    "Antalya",
+    "Baku",
+    "Addis Ababa",
+    "Belém",
+    "None of the above"
+   ],
+   "options_hi": [
+    "अंताल्या",
+    "बाकू",
+    "अदीस अबाबा",
+    "बेलेम",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Antalya is in Türkiye. COP30 was in Belém, COP29 in Baku; COP32 will be in Addis Ababa.",
+   "explanation_hi": "अंताल्या तुर्किये में है। COP30 बेलेम में, COP29 बाकू में हुआ; COP32 अदीस अबाबा में होगा।"
+  },
+  {
+   "no": 36,
+   "type": "mcq",
+   "subject": "polity",
+   "question": "On the recommendation of which committee were Fundamental Duties added to the Constitution?",
+   "question_hi": "किस समिति की सिफारिश पर संविधान में मूल कर्तव्य जोड़े गए?",
+   "options": [
+    "Swaran Singh Committee",
+    "Indrajit Gupta Committee",
+    "Dinesh Goswami Committee",
+    "Sarkaria Commission",
+    "None of the above"
+   ],
+   "options_hi": [
+    "स्वर्ण सिंह समिति",
+    "इंद्रजीत गुप्त समिति",
+    "दिनेश गोस्वामी समिति",
+    "सरकारिया आयोग",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "They were added in 1976 by the 42nd Amendment (Part IV-A, Article 51A).",
+   "explanation_hi": "ये 1976 में 42वें संशोधन द्वारा जोड़े गए (भाग IV-A, अनुच्छेद 51A)।"
+  },
+  {
+   "no": 37,
+   "type": "mcq",
+   "subject": "current_affairs",
+   "question": "Which Indian village was named a 'Best Tourism Village 2026' by UN Tourism?",
+   "question_hi": "UN Tourism ने किस भारतीय गाँव को 'सर्वश्रेष्ठ पर्यटन गाँव 2026' घोषित किया?",
+   "options": [
+    "Dhordo",
+    "Dholavira",
+    "Pochampally",
+    "Ahobilam",
+    "None of the above"
+   ],
+   "options_hi": [
+    "धोरडो",
+    "धोलावीरा",
+    "पोचमपल्ली",
+    "अहोबिलम",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "Dholavira is in Kutch, Gujarat. Ahobilam was chosen for the Upgrade Programme; Dhordo won in 2023.",
+   "explanation_hi": "धोलावीरा गुजरात के कच्छ में है। अहोबिलम को अपग्रेड प्रोग्राम में चुना गया; धोरडो 2023 में चुना गया था।"
+  },
+  {
+   "no": 38,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "Which of the following Indian wetlands is included in the Montreux Record?",
+   "question_hi": "निम्नलिखित में से कौन-सी भारतीय आर्द्रभूमि मॉन्ट्रियो रिकॉर्ड में शामिल है?",
+   "options": [
+    "Loktak Lake",
+    "Sambhar Lake",
+    "Chilika Lake",
+    "Wular Lake",
+    "None of the above"
+   ],
+   "options_hi": [
+    "लोकटक झील",
+    "सांभर झील",
+    "चिल्का झील",
+    "वुलर झील",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "The other Indian site on it is Keoladeo National Park. Chilika was removed in 2002.",
+   "explanation_hi": "इसमें दूसरा भारतीय स्थल केवलादेव राष्ट्रीय उद्यान है। चिल्का को 2002 में हटा दिया गया।"
+  },
+  {
+   "no": 39,
+   "type": "mcq",
+   "subject": "history",
+   "question": "The Ryotwari system in the Madras Presidency is associated with whom?",
+   "question_hi": "मद्रास प्रेसीडेंसी की रैयतवाड़ी व्यवस्था किससे संबंधित है?",
+   "options": [
+    "John Shore",
+    "Holt Mackenzie",
+    "Thomas Munro",
+    "Lord Cornwallis",
+    "None of the above"
+   ],
+   "options_hi": [
+    "जॉन शोर",
+    "होल्ट मैकेंज़ी",
+    "थॉमस मुनरो",
+    "लॉर्ड कॉर्नवालिस",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Cornwallis and Shore are linked with the Permanent Settlement, Mackenzie with Mahalwari.",
+   "explanation_hi": "कॉर्नवालिस और शोर स्थायी बंदोबस्त से, मैकेंज़ी महालवाड़ी से जुड़े हैं।"
+  },
+  {
+   "no": 40,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the candidates who appeared and passed in an examination in five districts. Which district has the highest pass percentage?",
+   "question_hi": "तालिका में पाँच जनपदों में एक परीक्षा में सम्मिलित और उत्तीर्ण अभ्यर्थियों की संख्या दी है। किस जनपद का उत्तीर्ण प्रतिशत सबसे अधिक है?",
+   "table": [
+    [
+     "District",
+     "Appeared",
+     "Passed"
+    ],
+    [
+     "Lucknow",
+     "800",
+     "480"
+    ],
+    [
+     "Kanpur",
+     "750",
+     "525"
+    ],
+    [
+     "Varanasi",
+     "600",
+     "390"
+    ],
+    [
+     "Agra",
+     "900",
+     "585"
+    ],
+    [
+     "Meerut",
+     "500",
+     "400"
+    ]
+   ],
+   "table_hi": [
+    [
+     "जनपद",
+     "सम्मिलित",
+     "उत्तीर्ण"
+    ],
+    [
+     "लखनऊ",
+     "800",
+     "480"
+    ],
+    [
+     "कानपुर",
+     "750",
+     "525"
+    ],
+    [
+     "वाराणसी",
+     "600",
+     "390"
+    ],
+    [
+     "आगरा",
+     "900",
+     "585"
+    ],
+    [
+     "मेरठ",
+     "500",
+     "400"
+    ]
+   ],
+   "options": [
+    "Varanasi",
+    "Kanpur",
+    "Meerut",
+    "Agra",
+    "None of the above"
+   ],
+   "options_hi": [
+    "वाराणसी",
+    "कानपुर",
+    "मेरठ",
+    "आगरा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Meerut 80%, Kanpur 70%, Varanasi and Agra 65%, Lucknow 60%.",
+   "explanation_hi": "मेरठ 80%, कानपुर 70%, वाराणसी और आगरा 65%, लखनऊ 60%।"
+  },
+  {
+   "no": 41,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the candidates who appeared and passed in an examination in five districts. How many candidates failed in all five districts together?",
+   "question_hi": "तालिका में पाँच जनपदों में एक परीक्षा में सम्मिलित और उत्तीर्ण अभ्यर्थियों की संख्या दी है। पाँचों जनपदों में मिलाकर कुल कितने अभ्यर्थी अनुत्तीर्ण हुए?",
+   "table": [
+    [
+     "District",
+     "Appeared",
+     "Passed"
+    ],
+    [
+     "Lucknow",
+     "800",
+     "480"
+    ],
+    [
+     "Kanpur",
+     "750",
+     "525"
+    ],
+    [
+     "Varanasi",
+     "600",
+     "390"
+    ],
+    [
+     "Agra",
+     "900",
+     "585"
+    ],
+    [
+     "Meerut",
+     "500",
+     "400"
+    ]
+   ],
+   "table_hi": [
+    [
+     "जनपद",
+     "सम्मिलित",
+     "उत्तीर्ण"
+    ],
+    [
+     "लखनऊ",
+     "800",
+     "480"
+    ],
+    [
+     "कानपुर",
+     "750",
+     "525"
+    ],
+    [
+     "वाराणसी",
+     "600",
+     "390"
+    ],
+    [
+     "आगरा",
+     "900",
+     "585"
+    ],
+    [
+     "मेरठ",
+     "500",
+     "400"
+    ]
+   ],
+   "options": [
+    "1270",
+    "1180",
+    "1070",
+    "1170",
+    "None of the above"
+   ],
+   "options_hi": [
+    "1270",
+    "1180",
+    "1070",
+    "1170",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "3550 appeared, 2380 passed; 3550 − 2380 = 1170.",
+   "explanation_hi": "3550 सम्मिलित, 2380 उत्तीर्ण; 3550 − 2380 = 1170।"
+  },
+  {
+   "no": 42,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the candidates who appeared and passed in an examination in five districts. What is the average number of candidates who passed per district?",
+   "question_hi": "तालिका में पाँच जनपदों में एक परीक्षा में सम्मिलित और उत्तीर्ण अभ्यर्थियों की संख्या दी है। प्रति जनपद उत्तीर्ण अभ्यर्थियों की औसत संख्या क्या है?",
+   "table": [
+    [
+     "District",
+     "Appeared",
+     "Passed"
+    ],
+    [
+     "Lucknow",
+     "800",
+     "480"
+    ],
+    [
+     "Kanpur",
+     "750",
+     "525"
+    ],
+    [
+     "Varanasi",
+     "600",
+     "390"
+    ],
+    [
+     "Agra",
+     "900",
+     "585"
+    ],
+    [
+     "Meerut",
+     "500",
+     "400"
+    ]
+   ],
+   "table_hi": [
+    [
+     "जनपद",
+     "सम्मिलित",
+     "उत्तीर्ण"
+    ],
+    [
+     "लखनऊ",
+     "800",
+     "480"
+    ],
+    [
+     "कानपुर",
+     "750",
+     "525"
+    ],
+    [
+     "वाराणसी",
+     "600",
+     "390"
+    ],
+    [
+     "आगरा",
+     "900",
+     "585"
+    ],
+    [
+     "मेरठ",
+     "500",
+     "400"
+    ]
+   ],
+   "options": [
+    "486",
+    "476",
+    "466",
+    "496",
+    "None of the above"
+   ],
+   "options_hi": [
+    "486",
+    "476",
+    "466",
+    "496",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "2380 ÷ 5 = 476.",
+   "explanation_hi": "2380 ÷ 5 = 476।"
+  },
+  {
+   "no": 43,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the candidates who appeared and passed in an examination in five districts. What is the ratio of passed candidates in Varanasi to those in Agra?",
+   "question_hi": "तालिका में पाँच जनपदों में एक परीक्षा में सम्मिलित और उत्तीर्ण अभ्यर्थियों की संख्या दी है। वाराणसी और आगरा के उत्तीर्ण अभ्यर्थियों का अनुपात क्या है?",
+   "table": [
+    [
+     "District",
+     "Appeared",
+     "Passed"
+    ],
+    [
+     "Lucknow",
+     "800",
+     "480"
+    ],
+    [
+     "Kanpur",
+     "750",
+     "525"
+    ],
+    [
+     "Varanasi",
+     "600",
+     "390"
+    ],
+    [
+     "Agra",
+     "900",
+     "585"
+    ],
+    [
+     "Meerut",
+     "500",
+     "400"
+    ]
+   ],
+   "table_hi": [
+    [
+     "जनपद",
+     "सम्मिलित",
+     "उत्तीर्ण"
+    ],
+    [
+     "लखनऊ",
+     "800",
+     "480"
+    ],
+    [
+     "कानपुर",
+     "750",
+     "525"
+    ],
+    [
+     "वाराणसी",
+     "600",
+     "390"
+    ],
+    [
+     "आगरा",
+     "900",
+     "585"
+    ],
+    [
+     "मेरठ",
+     "500",
+     "400"
+    ]
+   ],
+   "options": [
+    "3 : 2",
+    "2 : 3",
+    "4 : 5",
+    "3 : 4",
+    "None of the above"
+   ],
+   "options_hi": [
+    "3 : 2",
+    "2 : 3",
+    "4 : 5",
+    "3 : 4",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "390 : 585 = 2 : 3.",
+   "explanation_hi": "390 : 585 = 2 : 3।"
+  },
+  {
+   "no": 44,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the candidates who appeared and passed in an examination in five districts. By what percent is the number of candidates who appeared in Agra more than that in Varanasi?",
+   "question_hi": "तालिका में पाँच जनपदों में एक परीक्षा में सम्मिलित और उत्तीर्ण अभ्यर्थियों की संख्या दी है। आगरा में सम्मिलित अभ्यर्थियों की संख्या वाराणसी से कितने प्रतिशत अधिक है?",
+   "table": [
+    [
+     "District",
+     "Appeared",
+     "Passed"
+    ],
+    [
+     "Lucknow",
+     "800",
+     "480"
+    ],
+    [
+     "Kanpur",
+     "750",
+     "525"
+    ],
+    [
+     "Varanasi",
+     "600",
+     "390"
+    ],
+    [
+     "Agra",
+     "900",
+     "585"
+    ],
+    [
+     "Meerut",
+     "500",
+     "400"
+    ]
+   ],
+   "table_hi": [
+    [
+     "जनपद",
+     "सम्मिलित",
+     "उत्तीर्ण"
+    ],
+    [
+     "लखनऊ",
+     "800",
+     "480"
+    ],
+    [
+     "कानपुर",
+     "750",
+     "525"
+    ],
+    [
+     "वाराणसी",
+     "600",
+     "390"
+    ],
+    [
+     "आगरा",
+     "900",
+     "585"
+    ],
+    [
+     "मेरठ",
+     "500",
+     "400"
+    ]
+   ],
+   "options": [
+    "33.3%",
+    "40%",
+    "50%",
+    "45%",
+    "None of the above"
+   ],
+   "options_hi": [
+    "33.3%",
+    "40%",
+    "50%",
+    "45%",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "(900 − 600) ÷ 600 × 100 = 50%.",
+   "explanation_hi": "(900 − 600) ÷ 600 × 100 = 50%।"
+  },
+  {
+   "no": 45,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the milk collected by a village cooperative society in five years. In which year was the percentage increase over the previous year the highest?",
+   "question_hi": "तालिका में एक ग्राम सहकारी समिति का पाँच वर्षों का दुग्ध संग्रह दिया है। किस वर्ष पिछले वर्ष की तुलना में प्रतिशत वृद्धि सबसे अधिक थी?",
+   "table": [
+    [
+     "Year",
+     "Milk collected (thousand litres)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "table_hi": [
+    [
+     "वर्ष",
+     "दुग्ध संग्रह (हजार लीटर)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "options": [
+    "2023",
+    "2025",
+    "2024",
+    "2022",
+    "None of the above"
+   ],
+   "options_hi": [
+    "2023",
+    "2025",
+    "2024",
+    "2022",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "2022: 25%, 2023: 20%, 2024: 10%, 2025: about 27.3%.",
+   "explanation_hi": "2022: 25%, 2023: 20%, 2024: 10%, 2025: लगभग 27.3%।"
+  },
+  {
+   "no": 46,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the milk collected by a village cooperative society in five years. What is the average yearly milk collection (in thousand litres)?",
+   "question_hi": "तालिका में एक ग्राम सहकारी समिति का पाँच वर्षों का दुग्ध संग्रह दिया है। औसत वार्षिक दुग्ध संग्रह (हजार लीटर में) कितना है?",
+   "table": [
+    [
+     "Year",
+     "Milk collected (thousand litres)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "table_hi": [
+    [
+     "वर्ष",
+     "दुग्ध संग्रह (हजार लीटर)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "options": [
+    "290",
+    "300",
+    "320",
+    "310",
+    "None of the above"
+   ],
+   "options_hi": [
+    "290",
+    "300",
+    "320",
+    "310",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "Total 1500 ÷ 5 = 300.",
+   "explanation_hi": "कुल 1500 ÷ 5 = 300।"
+  },
+  {
+   "no": 47,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the milk collected by a village cooperative society in five years. By what percent did the collection increase from 2021 to 2025?",
+   "question_hi": "तालिका में एक ग्राम सहकारी समिति का पाँच वर्षों का दुग्ध संग्रह दिया है। 2021 से 2025 तक संग्रह में कितने प्रतिशत वृद्धि हुई?",
+   "table": [
+    [
+     "Year",
+     "Milk collected (thousand litres)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "table_hi": [
+    [
+     "वर्ष",
+     "दुग्ध संग्रह (हजार लीटर)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "options": [
+    "120%",
+    "105%",
+    "52.4%",
+    "110%",
+    "None of the above"
+   ],
+   "options_hi": [
+    "120%",
+    "105%",
+    "52.4%",
+    "110%",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "(420 − 200) ÷ 200 × 100 = 110%.",
+   "explanation_hi": "(420 − 200) ÷ 200 × 100 = 110%।"
+  },
+  {
+   "no": 48,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "The table shows the milk collected by a village cooperative society in five years. If the five years' total is shown in a pie chart, what will be the central angle for 2023?",
+   "question_hi": "तालिका में एक ग्राम सहकारी समिति का पाँच वर्षों का दुग्ध संग्रह दिया है। यदि पाँचों वर्षों का कुल संग्रह पाई चार्ट में दिखाया जाए, तो 2023 का केंद्रीय कोण कितना होगा?",
+   "table": [
+    [
+     "Year",
+     "Milk collected (thousand litres)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "table_hi": [
+    [
+     "वर्ष",
+     "दुग्ध संग्रह (हजार लीटर)"
+    ],
+    [
+     "2021",
+     "200"
+    ],
+    [
+     "2022",
+     "250"
+    ],
+    [
+     "2023",
+     "300"
+    ],
+    [
+     "2024",
+     "330"
+    ],
+    [
+     "2025",
+     "420"
+    ]
+   ],
+   "options": [
+    "75°",
+    "90°",
+    "60°",
+    "72°",
+    "None of the above"
+   ],
+   "options_hi": [
+    "75°",
+    "90°",
+    "60°",
+    "72°",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "300 ÷ 1500 × 360° = 72°.",
+   "explanation_hi": "300 ÷ 1500 × 360° = 72°।"
+  },
+  {
+   "no": 49,
+   "type": "mcq",
+   "subject": "data_interpretation",
+   "question": "What is the sum of the median and the mode of 12, 7, 15, 9, 21, 7, 13?",
+   "question_hi": "आँकड़ों 12, 7, 15, 9, 21, 7, 13 की माध्यिका और बहुलक का योग क्या है?",
+   "options": [
+    "19",
+    "24",
+    "21",
+    "16",
+    "None of the above"
+   ],
+   "options_hi": [
+    "19",
+    "24",
+    "21",
+    "16",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "In order: 7, 7, 9, 12, 13, 15, 21. Median 12, mode 7; sum 19.",
+   "explanation_hi": "क्रम में: 7, 7, 9, 12, 13, 15, 21। माध्यिका 12, बहुलक 7; योग 19।"
+  },
+  {
+   "no": 50,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "The EIA Notification, 2006 was issued under which Act?",
+   "question_hi": "EIA अधिसूचना, 2006 किस अधिनियम के अंतर्गत जारी हुई?",
+   "options": [
+    "Air Act, 1981",
+    "Water Act, 1974",
+    "Wild Life (Protection) Act, 1972",
+    "Environment (Protection) Act, 1986",
+    "None of the above"
+   ],
+   "options_hi": [
+    "वायु अधिनियम, 1981",
+    "जल अधिनियम, 1974",
+    "वन्यजीव (संरक्षण) अधिनियम, 1972",
+    "पर्यावरण (संरक्षण) अधिनियम, 1986",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "The 1986 Act was made after the Bhopal gas tragedy; the first EIA notification came in 1994.",
+   "explanation_hi": "1986 का अधिनियम भोपाल गैस त्रासदी के बाद बना; पहली EIA अधिसूचना 1994 में आई।"
+  },
+  {
+   "no": 51,
+   "type": "mcq",
+   "subject": "rural_development",
+   "question": "Which of the following is NOT a rural development programme?",
+   "question_hi": "निम्नलिखित में से कौन ग्रामीण विकास कार्यक्रम नहीं है?",
+   "options": [
+    "DAY-NRLM",
+    "AMRUT",
+    "DDU-GKY",
+    "PMGSY",
+    "None of the above"
+   ],
+   "options_hi": [
+    "राष्ट्रीय ग्रामीण आजीविका मिशन (DAY-NRLM)",
+    "अमृत (AMRUT)",
+    "दीनदयाल उपाध्याय ग्रामीण कौशल्य योजना (DDU-GKY)",
+    "प्रधानमंत्री ग्राम सड़क योजना (PMGSY)",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "AMRUT (2015) is for cities: water supply, sewerage and green spaces.",
+   "explanation_hi": "अमृत (2015) शहरों के लिए है: जलापूर्ति, सीवरेज और हरित क्षेत्र।"
+  },
+  {
+   "no": 52,
+   "type": "mcq",
+   "subject": "science",
+   "question": "Which institution developed Nano Urea (Liquid) in India?",
+   "question_hi": "भारत में नैनो यूरिया (तरल) किस संस्था ने विकसित किया?",
+   "options": [
+    "KRIBHCO",
+    "IFFCO",
+    "National Fertilizers Limited",
+    "IARI",
+    "None of the above"
+   ],
+   "options_hi": [
+    "कृभको",
+    "इफको",
+    "नेशनल फर्टिलाइजर्स लिमिटेड",
+    "भारतीय कृषि अनुसंधान संस्थान",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "It was developed at IFFCO's Nano Biotechnology Research Centre, Kalol (Gujarat).",
+   "explanation_hi": "इसे इफको के नैनो बायोटेक्नोलॉजी रिसर्च सेंटर, कलोल (गुजरात) में विकसित किया गया।"
+  },
+  {
+   "no": 53,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "According to Census 2011, which State had the lowest sex ratio?",
+   "question_hi": "जनगणना 2011 के अनुसार किस राज्य का लिंगानुपात सबसे कम था?",
+   "options": [
+    "Punjab",
+    "Uttar Pradesh",
+    "Haryana",
+    "Bihar",
+    "None of the above"
+   ],
+   "options_hi": [
+    "पंजाब",
+    "उत्तर प्रदेश",
+    "हरियाणा",
+    "बिहार",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Haryana 879, Punjab 895, Uttar Pradesh 912, Bihar 918.",
+   "explanation_hi": "हरियाणा 879, पंजाब 895, उत्तर प्रदेश 912, बिहार 918।"
+  },
+  {
+   "no": 54,
+   "type": "mcq",
+   "subject": "current_affairs",
+   "question": "Who was appointed Chairman of DRDO in December 2026?",
+   "question_hi": "दिसंबर 2026 में DRDO का अध्यक्ष किसे नियुक्त किया गया?",
+   "options": [
+    "Jagannath Nayak",
+    "G. Satheesh Reddy",
+    "V. Narayanan",
+    "Samir V. Kamat",
+    "None of the above"
+   ],
+   "options_hi": [
+    "जगन्नाथ नायक",
+    "जी. सतीश रेड्डी",
+    "वी. नारायणन",
+    "समीर वी. कामत",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Samir V. Kamat and G. Satheesh Reddy are former chairmen; V. Narayanan became ISRO chairman in January 2025.",
+   "explanation_hi": "समीर वी. कामत और जी. सतीश रेड्डी पूर्व अध्यक्ष हैं; वी. नारायणन जनवरी 2025 में ISRO अध्यक्ष बने।"
+  },
+  {
+   "no": 55,
+   "type": "statements",
+   "subject": "polity",
+   "question": "With reference to the State Election Commission, consider the following statements:",
+   "question_hi": "राज्य निर्वाचन आयोग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It conducts elections to the State Legislative Assembly.",
+    "It is provided for in Article 243K.",
+    "The State Election Commissioner is appointed by the Governor."
+   ],
+   "statements_hi": [
+    "यह राज्य विधान सभा के चुनाव कराता है।",
+    "इसका प्रावधान अनुच्छेद 243K में है।",
+    "राज्य निर्वाचन आयुक्त की नियुक्ति राज्यपाल करता है।"
+   ],
+   "prompt": "Which of the statements given above are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "None of the above"
+   ],
+   "options_hi": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "It conducts Panchayat and Municipality elections. The Election Commission of India conducts Assembly elections.",
+   "explanation_hi": "यह पंचायत और नगरपालिका चुनाव कराता है। विधान सभा चुनाव भारत निर्वाचन आयोग कराता है।"
+  },
+  {
+   "no": 56,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "Sustainable Development Goal 6 is related to which subject?",
+   "question_hi": "सतत विकास लक्ष्य 6 किस विषय से संबंधित है?",
+   "options": [
+    "Clean water and sanitation",
+    "Climate action",
+    "Gender equality",
+    "Quality education",
+    "None of the above"
+   ],
+   "options_hi": [
+    "स्वच्छ जल और स्वच्छता",
+    "जलवायु कार्रवाई",
+    "लैंगिक समानता",
+    "गुणवत्तापूर्ण शिक्षा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Quality education is Goal 4, gender equality Goal 5 and climate action Goal 13.",
+   "explanation_hi": "गुणवत्तापूर्ण शिक्षा लक्ष्य 4, लैंगिक समानता लक्ष्य 5 और जलवायु कार्रवाई लक्ष्य 13 है।"
+  },
+  {
+   "no": 57,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "Who is the Chairperson of the District Disaster Management Authority?",
+   "question_hi": "जिला आपदा प्रबंधन प्राधिकरण का अध्यक्ष कौन होता है?",
+   "options": [
+    "District Magistrate",
+    "Chief Medical Officer",
+    "Chief Development Officer",
+    "Superintendent of Police",
+    "None of the above"
+   ],
+   "options_hi": [
+    "जिलाधिकारी",
+    "मुख्य चिकित्सा अधिकारी",
+    "मुख्य विकास अधिकारी",
+    "पुलिस अधीक्षक",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "The elected head of the Zila Panchayat is the co-chairperson (Section 25, DM Act, 2005).",
+   "explanation_hi": "जिला पंचायत का निर्वाचित प्रमुख सह-अध्यक्ष होता है (धारा 25, आपदा प्रबंधन अधिनियम, 2005)।"
+  },
+  {
+   "no": 58,
+   "type": "mcq",
+   "subject": "history",
+   "question": "Who ran the underground Congress Radio during the Quit India Movement?",
+   "question_hi": "भारत छोड़ो आंदोलन के दौरान भूमिगत कांग्रेस रेडियो का संचालन किसने किया?",
+   "options": [
+    "Matangini Hazra",
+    "Usha Mehta",
+    "Sarojini Naidu",
+    "Sucheta Kripalani",
+    "None of the above"
+   ],
+   "options_hi": [
+    "मातंगिनी हाजरा",
+    "उषा मेहता",
+    "सरोजिनी नायडू",
+    "सुचेता कृपलानी",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "It broadcast from Bombay in 1942. Matangini Hazra was martyred at Tamluk.",
+   "explanation_hi": "इसका प्रसारण 1942 में बंबई से हुआ। मातंगिनी हाजरा तामलुक में शहीद हुईं।"
+  },
+  {
+   "no": 59,
+   "type": "mcq",
+   "subject": "polity",
+   "question": "Who was the first Chief Information Commissioner of India?",
+   "question_hi": "भारत के प्रथम मुख्य सूचना आयुक्त कौन थे?",
+   "options": [
+    "A.N. Tiwari",
+    "Satyananda Mishra",
+    "Deepak Sandhu",
+    "Wajahat Habibullah",
+    "None of the above"
+   ],
+   "options_hi": [
+    "ए.एन. तिवारी",
+    "सत्यानंद मिश्र",
+    "दीपक संधू",
+    "वजाहत हबीबुल्लाह",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "He took office in October 2005, after the RTI Act, 2005. Deepak Sandhu was the first woman in the post.",
+   "explanation_hi": "उन्होंने RTI अधिनियम, 2005 के बाद अक्टूबर 2005 में पद सँभाला। दीपक संधू इस पद पर पहली महिला थीं।"
+  },
+  {
+   "no": 60,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "When was NITI Aayog formed?",
+   "question_hi": "नीति आयोग का गठन कब हुआ?",
+   "options": [
+    "25 January 2016",
+    "15 August 2014",
+    "1 January 2015",
+    "1 April 2015",
+    "None of the above"
+   ],
+   "options_hi": [
+    "25 जनवरी 2016",
+    "15 अगस्त 2014",
+    "1 जनवरी 2015",
+    "1 अप्रैल 2015",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "It replaced the Planning Commission, which was set up in March 1950.",
+   "explanation_hi": "इसने मार्च 1950 में गठित योजना आयोग का स्थान लिया।"
+  },
+  {
+   "no": 61,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "The Khetri mines of Rajasthan are famous for which mineral?",
+   "question_hi": "राजस्थान की खेतड़ी खानें किस खनिज के लिए प्रसिद्ध हैं?",
+   "options": [
+    "Copper",
+    "Zinc",
+    "Bauxite",
+    "Mica",
+    "None of the above"
+   ],
+   "options_hi": [
+    "ताँबा",
+    "जस्ता",
+    "बॉक्साइट",
+    "अभ्रक",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Zinc is mined at Zawar and Rampura-Agucha in Rajasthan.",
+   "explanation_hi": "राजस्थान में जस्ता जावर और रामपुरा-आगूचा में निकाला जाता है।"
+  },
+  {
+   "no": 62,
+   "type": "mcq",
+   "subject": "rural_development",
+   "question": "Who gave the concept of PURA (Providing Urban Amenities in Rural Areas)?",
+   "question_hi": "PURA (ग्रामीण क्षेत्रों में शहरी सुविधाएँ) की संकल्पना किसने दी?",
+   "options": [
+    "Verghese Kurien",
+    "Nanaji Deshmukh",
+    "M.S. Swaminathan",
+    "A.P.J. Abdul Kalam",
+    "None of the above"
+   ],
+   "options_hi": [
+    "वर्गीज़ कुरियन",
+    "नानाजी देशमुख",
+    "एम.एस. स्वामीनाथन",
+    "ए.पी.जे. अब्दुल कलाम",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "It aims to give villages road, electronic, knowledge and economic links.",
+   "explanation_hi": "इसका उद्देश्य गाँवों को सड़क, इलेक्ट्रॉनिक, ज्ञान और आर्थिक संपर्क देना है।"
+  },
+  {
+   "no": 63,
+   "type": "mcq",
+   "subject": "science",
+   "question": "Which is India's first nuclear power station?",
+   "question_hi": "भारत का पहला परमाणु ऊर्जा संयंत्र कौन-सा है?",
+   "options": [
+    "Kaiga",
+    "Narora",
+    "Tarapur",
+    "Kalpakkam",
+    "None of the above"
+   ],
+   "options_hi": [
+    "कैगा",
+    "नरौरा",
+    "तारापुर",
+    "कलपक्कम",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Tarapur (Maharashtra) began commercial operation in 1969. Narora is in Uttar Pradesh.",
+   "explanation_hi": "तारापुर (महाराष्ट्र) 1969 में चालू हुआ। नरौरा उत्तर प्रदेश में है।"
+  },
+  {
+   "no": 64,
+   "type": "mcq",
+   "subject": "current_affairs",
+   "question": "In which city was the WorldSkills Competition 2026 held?",
+   "question_hi": "वर्ल्डस्किल्स प्रतियोगिता 2026 किस शहर में हुई?",
+   "options": [
+    "Abu Dhabi",
+    "Shanghai",
+    "Kazan",
+    "Lyon",
+    "None of the above"
+   ],
+   "options_hi": [
+    "अबू धाबी",
+    "शंघाई",
+    "कज़ान",
+    "ल्यों",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "Lyon hosted it in 2024, Kazan in 2019 and Abu Dhabi in 2017.",
+   "explanation_hi": "ल्यों ने 2024, कज़ान ने 2019 और अबू धाबी ने 2017 में मेजबानी की।"
+  },
+  {
+   "no": 65,
+   "type": "mcq",
+   "subject": "environment",
+   "question": "The thickness of the ozone layer is measured in which unit?",
+   "question_hi": "ओज़ोन परत की मोटाई किस इकाई में मापी जाती है?",
+   "options": [
+    "Dobson unit",
+    "Pascal",
+    "Becquerel",
+    "Decibel",
+    "None of the above"
+   ],
+   "options_hi": [
+    "डॉब्सन इकाई",
+    "पास्कल",
+    "बेकरेल",
+    "डेसिबल",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Decibel measures sound level, becquerel radioactivity and pascal pressure.",
+   "explanation_hi": "डेसिबल ध्वनि स्तर, बेकरेल रेडियोधर्मिता और पास्कल दाब की इकाई है।"
+  },
+  {
+   "no": 66,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which key changes a cell reference to absolute ($A$1) while editing a formula in MS Excel on Windows?",
+   "question_hi": "Windows पर MS Excel में सूत्र लिखते समय सेल संदर्भ को निरपेक्ष ($A$1) बनाने की कुंजी कौन-सी है?",
+   "options": [
+    "F9",
+    "F7",
+    "F2",
+    "F4",
+    "None of the above"
+   ],
+   "options_hi": [
+    "F9",
+    "F7",
+    "F2",
+    "F4",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "F2 edits the cell, F7 checks spelling and F9 recalculates.",
+   "explanation_hi": "F2 सेल संपादित करती है, F7 वर्तनी जाँचती है और F9 पुनर्गणना करती है।"
+  },
+  {
+   "no": 67,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "What is the shortcut to insert a page break in MS Word on Windows?",
+   "question_hi": "Windows पर MS Word में पेज ब्रेक डालने का शॉर्टकट क्या है?",
+   "options": [
+    "Alt + Enter",
+    "Shift + Enter",
+    "Ctrl + Enter",
+    "Ctrl + Shift + Enter",
+    "None of the above"
+   ],
+   "options_hi": [
+    "Alt + Enter",
+    "Shift + Enter",
+    "Ctrl + Enter",
+    "Ctrl + Shift + Enter",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Shift + Enter gives a line break and Ctrl + Shift + Enter a column break.",
+   "explanation_hi": "Shift + Enter से लाइन ब्रेक और Ctrl + Shift + Enter से कॉलम ब्रेक आता है।"
+  },
+  {
+   "no": 68,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "What is the length of an IPv6 address?",
+   "question_hi": "IPv6 पते की लंबाई कितनी होती है?",
+   "options": [
+    "32 bits",
+    "48 bits",
+    "128 bits",
+    "64 bits",
+    "None of the above"
+   ],
+   "options_hi": [
+    "32 बिट",
+    "48 बिट",
+    "128 बिट",
+    "64 बिट",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "IPv4 has 32 bits and a MAC address has 48 bits.",
+   "explanation_hi": "IPv4 में 32 बिट और MAC पते में 48 बिट होते हैं।"
+  },
+  {
+   "no": 69,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which is the default port number of HTTPS?",
+   "question_hi": "HTTPS का डिफ़ॉल्ट पोर्ट नंबर क्या है?",
+   "options": [
+    "443",
+    "53",
+    "80",
+    "25",
+    "None of the above"
+   ],
+   "options_hi": [
+    "443",
+    "53",
+    "80",
+    "25",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Port 80 is HTTP, 25 is SMTP and 53 is DNS.",
+   "explanation_hi": "पोर्ट 80 HTTP का, 25 SMTP का और 53 DNS का है।"
+  },
+  {
+   "no": 70,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which of the following is NOT an operating system?",
+   "question_hi": "निम्नलिखित में से कौन ऑपरेटिंग सिस्टम नहीं है?",
+   "options": [
+    "Android",
+    "macOS",
+    "Ubuntu",
+    "MySQL",
+    "None of the above"
+   ],
+   "options_hi": [
+    "एंड्रॉयड",
+    "मैक ओएस",
+    "उबंटू",
+    "माई एसक्यूएल",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "MySQL is a relational database management system.",
+   "explanation_hi": "MySQL एक रिलेशनल डेटाबेस प्रबंधन प्रणाली है।"
+  },
+  {
+   "no": 71,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which organisation developed the BHIM app?",
+   "question_hi": "BHIM ऐप किस संस्था ने विकसित किया?",
+   "options": [
+    "National Informatics Centre",
+    "NPCI",
+    "C-DAC",
+    "Reserve Bank of India",
+    "None of the above"
+   ],
+   "options_hi": [
+    "राष्ट्रीय सूचना विज्ञान केंद्र",
+    "एनपीसीआई",
+    "सी-डैक",
+    "भारतीय रिज़र्व बैंक",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "It was launched on 30 December 2016 and works on UPI.",
+   "explanation_hi": "इसकी शुरुआत 30 दिसंबर 2016 को हुई और यह UPI पर चलता है।"
+  },
+  {
+   "no": 72,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which MS Excel function counts all the cells that are not empty?",
+   "question_hi": "MS Excel का कौन-सा फ़ंक्शन उन सभी सेलों को गिनता है जो खाली नहीं हैं?",
+   "options": [
+    "COUNTIF",
+    "COUNTA",
+    "COUNT",
+    "COUNTBLANK",
+    "None of the above"
+   ],
+   "options_hi": [
+    "COUNTIF",
+    "COUNTA",
+    "COUNT",
+    "COUNTBLANK",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "COUNT counts only numbers, COUNTIF needs a condition and COUNTBLANK counts empty cells.",
+   "explanation_hi": "COUNT केवल संख्याएँ गिनता है, COUNTIF शर्त के अनुसार और COUNTBLANK खाली सेल गिनता है।"
+  },
+  {
+   "no": 73,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which organisation developed PARAM 8000, India's first supercomputer?",
+   "question_hi": "भारत का पहला सुपर कंप्यूटर PARAM 8000 किस संस्था ने विकसित किया?",
+   "options": [
+    "BARC",
+    "ISRO",
+    "C-DAC",
+    "IIT Kanpur",
+    "None of the above"
+   ],
+   "options_hi": [
+    "भाभा परमाणु अनुसंधान केंद्र",
+    "इसरो",
+    "सी-डैक",
+    "आईआईटी कानपुर",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "It was launched in 1991 under the leadership of Vijay P. Bhatkar.",
+   "explanation_hi": "यह विजय पी. भटकर के नेतृत्व में 1991 में प्रस्तुत हुआ।"
+  },
+  {
+   "no": 74,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "What is phishing done through SMS messages called?",
+   "question_hi": "SMS संदेशों के माध्यम से की जाने वाली फ़िशिंग क्या कहलाती है?",
+   "options": [
+    "Vishing",
+    "Smishing",
+    "Skimming",
+    "Pharming",
+    "None of the above"
+   ],
+   "options_hi": [
+    "विशिंग",
+    "स्मिशिंग",
+    "स्किमिंग",
+    "फ़ार्मिंग",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "Vishing uses voice calls and pharming sends users to a fake website.",
+   "explanation_hi": "विशिंग फ़ोन कॉल से होती है और फ़ार्मिंग उपयोगकर्ता को नकली वेबसाइट पर भेजती है।"
+  },
+  {
+   "no": 75,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which shortcut opens File Explorer in Windows?",
+   "question_hi": "Windows में फ़ाइल एक्सप्लोरर खोलने का शॉर्टकट क्या है?",
+   "options": [
+    "Windows + D",
+    "Windows + L",
+    "Windows + R",
+    "Windows + E",
+    "None of the above"
+   ],
+   "options_hi": [
+    "Windows + D",
+    "Windows + L",
+    "Windows + R",
+    "Windows + E",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "Windows + D shows the desktop, + R opens Run and + L locks the computer.",
+   "explanation_hi": "Windows + D डेस्कटॉप दिखाता है, + R रन खोलता है और + L कंप्यूटर लॉक करता है।"
+  },
+  {
+   "no": 76,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Who coined the term 'Internet of Things' in 1999?",
+   "question_hi": "1999 में 'Internet of Things' शब्द किसने दिया?",
+   "options": [
+    "Ray Tomlinson",
+    "Kevin Ashton",
+    "Vint Cerf",
+    "Tim Berners-Lee",
+    "None of the above"
+   ],
+   "options_hi": [
+    "रे टॉमलिंसन",
+    "केविन एश्टन",
+    "विंट सर्फ",
+    "टिम बर्नर्स-ली",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "Berners-Lee invented the World Wide Web and Tomlinson network e-mail.",
+   "explanation_hi": "बर्नर्स-ली ने वर्ल्ड वाइड वेब और टॉमलिंसन ने नेटवर्क ई-मेल का आविष्कार किया।"
+  },
+  {
+   "no": 77,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "What is the file extension of a macro-enabled MS Excel workbook?",
+   "question_hi": "मैक्रो-सक्षम MS Excel वर्कबुक का फ़ाइल एक्सटेंशन क्या है?",
+   "options": [
+    ".xlsm",
+    ".csv",
+    ".xltx",
+    ".xlsx",
+    "None of the above"
+   ],
+   "options_hi": [
+    ".xlsm",
+    ".csv",
+    ".xltx",
+    ".xlsx",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": ".xlsx cannot store macros and .xltx is a template.",
+   "explanation_hi": ".xlsx में मैक्रो सहेजे नहीं जा सकते और .xltx एक टेम्पलेट है।"
+  },
+  {
+   "no": 78,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which of the following memories is the fastest?",
+   "question_hi": "निम्नलिखित में से सबसे तेज़ मेमोरी कौन-सी है?",
+   "options": [
+    "Cache memory",
+    "SSD",
+    "CPU register",
+    "RAM",
+    "None of the above"
+   ],
+   "options_hi": [
+    "कैश मेमोरी",
+    "एसएसडी",
+    "सीपीयू रजिस्टर",
+    "रैम",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Speed order: register, cache, RAM, SSD.",
+   "explanation_hi": "गति का क्रम: रजिस्टर, कैश, रैम, एसएसडी।"
+  },
+  {
+   "no": 79,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "In the binary system used for memory, 1 terabyte (TB) is equal to:",
+   "question_hi": "मेमोरी की द्विआधारी (बाइनरी) प्रणाली में 1 टेराबाइट (TB) किसके बराबर है?",
+   "options": [
+    "1024 KB",
+    "1024 MB",
+    "1024 PB",
+    "1024 bytes",
+    "None of the above"
+   ],
+   "options_hi": [
+    "1024 KB",
+    "1024 MB",
+    "1024 PB",
+    "1024 बाइट",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "E",
+   "explanation": "1 TB = 1024 GB, which is not among (A)–(D).",
+   "explanation_hi": "1 TB = 1024 GB, जो (A) से (D) में नहीं है।"
+  },
+  {
+   "no": 80,
+   "type": "mcq",
+   "subject": "computer",
+   "question": "Which of the following is NOT one of the original '3 Vs' of Big Data?",
+   "question_hi": "निम्नलिखित में से कौन बिग डेटा के मूल '3 V' में शामिल नहीं है?",
+   "options": [
+    "Volume",
+    "Variety",
+    "Virtualisation",
+    "Velocity",
+    "None of the above"
+   ],
+   "options_hi": [
+    "मात्रा (Volume)",
+    "विविधता (Variety)",
+    "आभासीकरण (Virtualisation)",
+    "वेग (Velocity)",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Doug Laney described volume, velocity and variety in 2001.",
+   "explanation_hi": "डग लेनी ने 2001 में मात्रा, वेग और विविधता बताए।"
+  },
+  {
+   "no": 81,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Under which scheme, launched in Lucknow on 13 December 2026, are free scooters given to meritorious girl students?",
+   "question_hi": "13 दिसंबर 2026 को लखनऊ में शुरू हुई किस योजना में मेधावी छात्राओं को निःशुल्क स्कूटी दी जाती है?",
+   "options": [
+    "Rani Lakshmibai Scooty Yojana",
+    "Ahilyabai Holkar Scooty Yojana",
+    "Savitribai Phule Scooty Yojana",
+    "Avantibai Lodhi Scooty Yojana",
+    "None of the above"
+   ],
+   "options_hi": [
+    "रानी लक्ष्मीबाई स्कूटी योजना",
+    "अहिल्याबाई होल्कर स्कूटी योजना",
+    "सावित्रीबाई फुले स्कूटी योजना",
+    "अवंतीबाई लोधी स्कूटी योजना",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "In the first phase, 25,561 girls were selected.",
+   "explanation_hi": "पहले चरण में 25,561 छात्राओं का चयन हुआ।"
+  },
+  {
+   "no": 82,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Which Kakori revolutionary was hanged in Gonda jail on 17 December 1927?",
+   "question_hi": "काकोरी के किस क्रांतिकारी को 17 दिसंबर 1927 को गोंडा जेल में फाँसी दी गई?",
+   "options": [
+    "Rajendra Nath Lahiri",
+    "Roshan Singh",
+    "Ram Prasad Bismil",
+    "Ashfaqulla Khan",
+    "None of the above"
+   ],
+   "options_hi": [
+    "राजेंद्र नाथ लाहिड़ी",
+    "रोशन सिंह",
+    "राम प्रसाद बिस्मिल",
+    "अशफ़ाक़ उल्ला ख़ान",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Bismil was hanged in Gorakhpur, Ashfaqulla in Faizabad and Roshan Singh in Allahabad (Naini), on 19 December.",
+   "explanation_hi": "19 दिसंबर को बिस्मिल को गोरखपुर, अशफ़ाक़ उल्ला को फ़ैज़ाबाद और रोशन सिंह को इलाहाबाद (नैनी) में फाँसी दी गई।"
+  },
+  {
+   "no": 83,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "What was the total size of the Uttar Pradesh Budget for 2026–27?",
+   "question_hi": "उत्तर प्रदेश के बजट 2026–27 का कुल आकार कितना था?",
+   "options": [
+    "₹8.08 lakh crore",
+    "₹10.12 lakh crore",
+    "₹9.12 lakh crore",
+    "₹7.36 lakh crore",
+    "None of the above"
+   ],
+   "options_hi": [
+    "₹8.08 लाख करोड़",
+    "₹10.12 लाख करोड़",
+    "₹9.12 लाख करोड़",
+    "₹7.36 लाख करोड़",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "The exact figure is ₹9,12,696.35 crore, presented on 11 February 2026.",
+   "explanation_hi": "सटीक राशि ₹9,12,696.35 करोड़ है; बजट 11 फरवरी 2026 को प्रस्तुत हुआ।"
+  },
+  {
+   "no": 84,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Through which of these districts does the Ganga Expressway NOT pass?",
+   "question_hi": "गंगा एक्सप्रेसवे इनमें से किस जनपद से होकर नहीं गुजरता?",
+   "options": [
+    "Hapur",
+    "Pratapgarh",
+    "Budaun",
+    "Kannauj",
+    "None of the above"
+   ],
+   "options_hi": [
+    "हापुड़",
+    "प्रतापगढ़",
+    "बदायूँ",
+    "कन्नौज",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "The 594 km expressway joins Meerut to Prayagraj through 12 districts. The Agra–Lucknow Expressway passes through Kannauj.",
+   "explanation_hi": "594 किमी लंबा यह एक्सप्रेसवे 12 जनपदों से होकर मेरठ को प्रयागराज से जोड़ता है। कन्नौज से आगरा–लखनऊ एक्सप्रेसवे गुजरता है।"
+  },
+  {
+   "no": 85,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Which is the State animal of Uttar Pradesh?",
+   "question_hi": "उत्तर प्रदेश का राज्य पशु कौन-सा है?",
+   "options": [
+    "Blackbuck",
+    "Chital",
+    "Nilgai",
+    "Chinkara",
+    "None of the above"
+   ],
+   "options_hi": [
+    "काला हिरण",
+    "चीतल",
+    "नीलगाय",
+    "चिंकारा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "E",
+   "explanation": "It is the swamp deer (barasingha), which is not among (A)–(D).",
+   "explanation_hi": "राज्य पशु बारहसिंगा है, जो (A) से (D) में नहीं है।"
+  },
+  {
+   "no": 86,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "On which date did the UP Zamindari Abolition and Land Reforms Act come into force?",
+   "question_hi": "उत्तर प्रदेश जमींदारी विनाश एवं भूमि व्यवस्था अधिनियम किस तिथि से लागू हुआ?",
+   "options": [
+    "24 January 1951",
+    "1 July 1952",
+    "15 August 1952",
+    "26 January 1950",
+    "None of the above"
+   ],
+   "options_hi": [
+    "24 जनवरी 1951",
+    "1 जुलाई 1952",
+    "15 अगस्त 1952",
+    "26 जनवरी 1950",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "The Act of 1950 got the President's assent on 24 January 1951.",
+   "explanation_hi": "1950 के इस अधिनियम को राष्ट्रपति की स्वीकृति 24 जनवरी 1951 को मिली।"
+  },
+  {
+   "no": 87,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Shajar stone craft is the ODOP product of which district?",
+   "question_hi": "शजर पत्थर शिल्प किस जनपद का ODOP उत्पाद है?",
+   "options": [
+    "Jhansi",
+    "Mahoba",
+    "Chitrakoot",
+    "Banda",
+    "None of the above"
+   ],
+   "options_hi": [
+    "झाँसी",
+    "महोबा",
+    "चित्रकूट",
+    "बांदा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "The stone is found in the Ken river. Mahoba is known for Gaura stone and Jhansi for soft toys.",
+   "explanation_hi": "यह पत्थर केन नदी में मिलता है। महोबा गौरा पत्थर और झाँसी सॉफ्ट टॉय के लिए जानी जाती है।"
+  },
+  {
+   "no": 88,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "In which district is Ranipur Tiger Reserve mainly located?",
+   "question_hi": "रानीपुर टाइगर रिज़र्व मुख्यतः किस जनपद में है?",
+   "options": [
+    "Bijnor",
+    "Maharajganj",
+    "Sonbhadra",
+    "Chitrakoot",
+    "None of the above"
+   ],
+   "options_hi": [
+    "बिजनौर",
+    "महराजगंज",
+    "सोनभद्र",
+    "चित्रकूट",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "Notified in 2022, it is the State's fourth tiger reserve after Dudhwa, Pilibhit and Amangarh.",
+   "explanation_hi": "2022 में अधिसूचित यह दुधवा, पीलीभीत और अमानगढ़ के बाद राज्य का चौथा टाइगर रिज़र्व है।"
+  },
+  {
+   "no": 89,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Who wrote the novel 'Raag Darbari', which describes village life in Uttar Pradesh?",
+   "question_hi": "उत्तर प्रदेश के ग्रामीण जीवन पर आधारित उपन्यास 'राग दरबारी' के लेखक कौन हैं?",
+   "options": [
+    "Shrilal Shukla",
+    "Rahi Masoom Raza",
+    "Amritlal Nagar",
+    "Bhagwati Charan Verma",
+    "None of the above"
+   ],
+   "options_hi": [
+    "श्रीलाल शुक्ल",
+    "राही मासूम रज़ा",
+    "अमृतलाल नागर",
+    "भगवती चरण वर्मा",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "It is set in the village Shivpalganj and won the Sahitya Akademi Award for 1969.",
+   "explanation_hi": "यह शिवपालगंज गाँव की कथा है और इसे 1969 का साहित्य अकादमी पुरस्कार मिला।"
+  },
+  {
+   "no": 90,
+   "type": "match",
+   "subject": "up_special",
+   "listIHeading": "Bird sanctuary",
+   "listIHeading_hi": "पक्षी विहार",
+   "listIIHeading": "District",
+   "listIIHeading_hi": "जनपद",
+   "listI": [
+    "Samaspur",
+    "Sandi",
+    "Lakh Bahosi",
+    "Patna"
+   ],
+   "listI_hi": [
+    "समसपुर",
+    "सांडी",
+    "लाख बहोसी",
+    "पटना"
+   ],
+   "listII": [
+    "Kannauj",
+    "Raebareli",
+    "Etah",
+    "Hardoi"
+   ],
+   "listII_hi": [
+    "कन्नौज",
+    "रायबरेली",
+    "एटा",
+    "हरदोई"
+   ],
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-1, D-2",
+    "None of the above"
+   ],
+   "options_hi": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-1, D-2",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Samaspur – Raebareli; Sandi – Hardoi; Lakh Bahosi – Kannauj; Patna – Etah.",
+   "explanation_hi": "समसपुर – रायबरेली; सांडी – हरदोई; लाख बहोसी – कन्नौज; पटना – एटा।"
+  },
+  {
+   "no": 91,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Who led the Eka Movement in Awadh in 1921–22?",
+   "question_hi": "1921–22 में अवध के एका आंदोलन का नेतृत्व किसने किया?",
+   "options": [
+    "Jhinguri Singh",
+    "Baba Ramchandra",
+    "Madari Pasi",
+    "Gauri Shankar Mishra",
+    "None of the above"
+   ],
+   "options_hi": [
+    "झिंगुरी सिंह",
+    "बाबा रामचंद्र",
+    "मदारी पासी",
+    "गौरी शंकर मिश्र",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "It spread in Hardoi, Bahraich and Sitapur. Baba Ramchandra led the Awadh Kisan Sabha.",
+   "explanation_hi": "यह हरदोई, बहराइच और सीतापुर में फैला। बाबा रामचंद्र ने अवध किसान सभा का नेतृत्व किया।"
+  },
+  {
+   "no": 92,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "How many districts of Uttar Pradesh share a border with Nepal?",
+   "question_hi": "उत्तर प्रदेश के कितने जनपद नेपाल की सीमा से लगे हैं?",
+   "options": [
+    "7",
+    "5",
+    "9",
+    "6",
+    "None of the above"
+   ],
+   "options_hi": [
+    "7",
+    "5",
+    "9",
+    "6",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Pilibhit, Lakhimpur Kheri, Bahraich, Shravasti, Balrampur, Siddharthnagar and Maharajganj.",
+   "explanation_hi": "पीलीभीत, लखीमपुर खीरी, बहराइच, श्रावस्ती, बलरामपुर, सिद्धार्थनगर और महराजगंज।"
+  },
+  {
+   "no": 93,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "In which district is the Dashavatara temple of Deogarh?",
+   "question_hi": "देवगढ़ का दशावतार मंदिर किस जनपद में है?",
+   "options": [
+    "Mahoba",
+    "Lalitpur",
+    "Banda",
+    "Hamirpur",
+    "None of the above"
+   ],
+   "options_hi": [
+    "महोबा",
+    "ललितपुर",
+    "बांदा",
+    "हमीरपुर",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "It is a Gupta-period Vishnu temple on the Betwa river.",
+   "explanation_hi": "यह बेतवा नदी के तट पर गुप्तकालीन विष्णु मंदिर है।"
+  },
+  {
+   "no": 94,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Which of the following States does NOT share a border with Uttar Pradesh?",
+   "question_hi": "निम्नलिखित में से किस राज्य की सीमा उत्तर प्रदेश से नहीं लगती?",
+   "options": [
+    "Himachal Pradesh",
+    "Chhattisgarh",
+    "Jharkhand",
+    "West Bengal",
+    "None of the above"
+   ],
+   "options_hi": [
+    "हिमाचल प्रदेश",
+    "छत्तीसगढ़",
+    "झारखंड",
+    "पश्चिम बंगाल",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "Jharkhand and Chhattisgarh touch Sonbhadra; Himachal Pradesh touches Saharanpur.",
+   "explanation_hi": "झारखंड और छत्तीसगढ़ सोनभद्र से तथा हिमाचल प्रदेश सहारनपुर से लगता है।"
+  },
+  {
+   "no": 95,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "The folk song 'Kajri' is chiefly associated with which place?",
+   "question_hi": "लोकगीत 'कजरी' मुख्यतः किस स्थान से संबंधित है?",
+   "options": [
+    "Mathura",
+    "Bareilly",
+    "Mirzapur",
+    "Jhansi",
+    "None of the above"
+   ],
+   "options_hi": [
+    "मथुरा",
+    "बरेली",
+    "मिर्ज़ापुर",
+    "झाँसी",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "Kajri is sung in the rainy season (Sawan–Bhadon).",
+   "explanation_hi": "कजरी वर्षा ऋतु (सावन–भादों) में गाई जाती है।"
+  },
+  {
+   "no": 96,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "What was the literacy rate of Uttar Pradesh in Census 2011?",
+   "question_hi": "जनगणना 2011 में उत्तर प्रदेश की साक्षरता दर कितनी थी?",
+   "options": [
+    "74.04%",
+    "67.68%",
+    "56.27%",
+    "61.80%",
+    "None of the above"
+   ],
+   "options_hi": [
+    "74.04%",
+    "67.68%",
+    "56.27%",
+    "61.80%",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "56.27% was the State's rate in 2001; 61.80% was Bihar's; 74.04% was first reported for India.",
+   "explanation_hi": "56.27% राज्य की 2001 की दर थी; 61.80% बिहार की; 74.04% भारत की प्रारंभिक दर थी।"
+  },
+  {
+   "no": 97,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Which Sharqi ruler completed the Atala Masjid of Jaunpur in 1408?",
+   "question_hi": "1408 में जौनपुर की अटाला मस्जिद किस शर्की शासक ने पूरी कराई?",
+   "options": [
+    "Ibrahim Shah",
+    "Hussain Shah",
+    "Malik Sarwar",
+    "Mahmud Shah",
+    "None of the above"
+   ],
+   "options_hi": [
+    "इब्राहिम शाह",
+    "हुसैन शाह",
+    "मलिक सरवर",
+    "महमूद शाह",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "A",
+   "explanation": "Jaunpur was called the 'Shiraz of the East' in his time. Malik Sarwar founded the dynasty.",
+   "explanation_hi": "उनके समय जौनपुर को 'पूर्व का शिराज' कहा गया। मलिक सरवर ने वंश की स्थापना की।"
+  },
+  {
+   "no": 98,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Where is the ICAR-Indian Institute of Sugarcane Research located?",
+   "question_hi": "ICAR-भारतीय गन्ना अनुसंधान संस्थान कहाँ स्थित है?",
+   "options": [
+    "Shahjahanpur",
+    "Lucknow",
+    "Kanpur",
+    "Meerut",
+    "None of the above"
+   ],
+   "options_hi": [
+    "शाहजहाँपुर",
+    "लखनऊ",
+    "कानपुर",
+    "मेरठ",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "B",
+   "explanation": "Kanpur has the National Sugar Institute; Shahjahanpur has the UP Council of Sugarcane Research.",
+   "explanation_hi": "कानपुर में राष्ट्रीय शर्करा संस्थान और शाहजहाँपुर में उ.प्र. गन्ना शोध परिषद है।"
+  },
+  {
+   "no": 99,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Govind Ballabh Pant Sagar, a man-made lake, is formed by which dam?",
+   "question_hi": "मानव निर्मित झील गोविंद बल्लभ पंत सागर किस बाँध से बनी है?",
+   "options": [
+    "Meja Dam",
+    "Parichha Dam",
+    "Rajghat Dam",
+    "Rihand Dam",
+    "None of the above"
+   ],
+   "options_hi": [
+    "मेजा बाँध",
+    "परीछा बाँध",
+    "राजघाट बाँध",
+    "रिहंद बाँध",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "D",
+   "explanation": "It is at Pipri in Sonbhadra district, on the Rihand, a tributary of the Son.",
+   "explanation_hi": "यह सोनभद्र जनपद के पिपरी में सोन की सहायक रिहंद नदी पर है।"
+  },
+  {
+   "no": 100,
+   "type": "mcq",
+   "subject": "up_special",
+   "question": "Kala Namak rice is the ODOP product of which district?",
+   "question_hi": "काला नमक चावल किस जनपद का ODOP उत्पाद है?",
+   "options": [
+    "Firozabad",
+    "Pilibhit",
+    "Siddharthnagar",
+    "Moradabad",
+    "None of the above"
+   ],
+   "options_hi": [
+    "फ़िरोज़ाबाद",
+    "पीलीभीत",
+    "सिद्धार्थनगर",
+    "मुरादाबाद",
+    "उपर्युक्त में से कोई नहीं"
+   ],
+   "answer": "C",
+   "explanation": "It is also called 'Buddha rice'. Pilibhit is known for flutes, Moradabad for metal craft and Firozabad for glass.",
+   "explanation_hi": "इसे 'बुद्ध का चावल' भी कहते हैं। पीलीभीत बाँसुरी, मुरादाबाद धातु शिल्प और फ़िरोज़ाबाद काँच के लिए प्रसिद्ध है।"
+  }
+ ]
+}
